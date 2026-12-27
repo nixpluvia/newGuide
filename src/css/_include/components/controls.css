@@ -1,0 +1,209 @@
+/*===========================================================
+	@분류그룹 : Form > form-control (Input, Textarea)
+===========================================================*/
+/* #region form-control (Input, Textarea) */
+.f-ctrl {
+    --control-padding: 0 16px;
+    --control-border: var(--color-gray-30);
+    --control-radius: 10px;
+    --control-height: 40px;
+    --control-color: #353535;
+}
+.f-ctrl {display: block; width: 100%; padding: var(--control-padding); border: 1px solid var(--control-border); border-radius: var(--control-radius); font-weight: 400; font-size: 16px; color: var(--control-color);}
+
+/*-----------------------@variation------------------------*/
+:is(input, textarea).f-ctrl::placeholder {color: var(--color-gray-70);}
+
+/* input */
+input.f-ctrl {height: var(--control-height);}
+input.f-ctrl[data-size="xs"] {height: 24px; padding: 0 8px; border-radius: 4px; font-size: 15px;}
+input.f-ctrl[data-size="sm"] {height: 36px; padding: 0 8px; border-radius: 6px; font-size: 15px;}
+input.f-ctrl[data-size="lg"] {height: 44px; padding: 0 16px; font-size: 17px;}
+input.f-ctrl[data-size="xl"] {height: 48px; padding: 0 20px; font-size: 17px;}
+
+/* textarea */
+textarea.f-ctrl {height: 120px; padding: 16px; resize: none;}
+textarea.f-ctrl[data-size="xs"] {height: 80px; padding: 12px;}
+textarea.f-ctrl[data-size="sm"] {height: 100px; padding: 12px;}
+textarea.f-ctrl[data-size="lg"] {height: 160px; padding: 16px; border-radius: 8px; font-size: 19px;}
+textarea.f-ctrl[data-size="xl"] {height: 200px; padding: 20px; border-radius: 8px; font-size: 19px;}
+
+/* select */
+select.f-ctrl {height: var(--control-height); padding-left: 16px; padding-right: 36px; background: #fff url(@@root/images/site/kor/common/layout.svg#i-arr-down-gray) no-repeat center right 12px; background-size: 20px;}
+select.f-ctrl > option {color: inherit;}
+select.f-ctrl > option:disabled {background-color: var(--color-gray-30); color: var(--color-gray-70);}
+select.f-ctrl:disabled {border-color:  var(--color-gray-40); background-color: var(--color-gray-30); color: var(--color-gray-70);}
+
+select.f-ctrl[data-size="xs"] {height: 24px; padding-left: 8px; padding-right: 32px; border-radius: 4px; background-position: center right 8px; background-size: 16px; font-size: 15px;}
+select.f-ctrl[data-size="sm"] {height: 32px; padding-left: 8px; padding-right: 32px; border-radius: 4px; background-position: center right 8px; background-size: 16px; font-size: 15px;}
+select.f-ctrl[data-size="lg"] {height: 44px; padding-left: 16px; font-size: 17px;}
+select.f-ctrl[data-size="xl"] {height: 48px; padding-left: 20px; padding-right: 44px; background-position: center right 20px; background-size: 24px; font-size: 17px;}
+
+/* hide */
+.f-hide {position: relative;}
+.f-hide > input.f-ctrl {padding-right: 48px;}
+.f-hide > .btn-toggle {display: block; position: absolute; top: 50%; right: 12px; width: 20px; height: 20px; background: url(@@root/images/site/kor/common/layout.svg#i-hide) no-repeat center / 20px; transform: translateY(-50%);}
+
+/* datepicker */
+.f-ctrl.hasDatepicker {padding-left: 44px;}
+.f-ctrl.hasDatepicker {background-image: url(@@root/images/site/kor/common/datepicker.svg); background-repeat: no-repeat; background-size: 20px; background-position: left 16px center;}
+
+/*-----------------------@interaction----------------------*/
+.f-ctrl {transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;}
+
+/* state */	
+:is(input, textarea).f-ctrl:read-only {border-color: var(--color-gray-40); background-color: #FAFAFA; color: var(--color-gray-70);}
+:is(input, textarea).f-ctrl:read-only::placeholder {color: var(--color-gray-70);}
+:is(input, textarea).f-ctrl:disabled {border-color: var(--color-gray-40); background-color: #FAFAFA; color: var(--color-gray-70);}
+:is(input, textarea).f-ctrl:disabled::placeholder {color: var(--color-gray-70);}
+
+/* focus */
+.f-ctrl:not(:read-only):focus,
+select.f-ctrl:focus {border-color: var(--color-lv1-60); outline: 1px solid rgb(36, 107, 235); outline-offset: -1px; box-shadow: 0 0 0 4px rgba(13, 110, 253, .25);}
+
+/* hide */
+.f-hide > .btn-toggle:is(:hover, :focus) {background-image: url(@@root/images/site/kor/common/layout.svg#i-hide-primary);}
+.f-hide > .btn-toggle.active {background-image: url(@@root/images/site/kor/common/layout.svg#i-show);}
+.f-hide > .btn-toggle.active:is(:hover, :focus) {background-image: url(@@root/images/site/kor/common/layout.svg#i-show-primary);}
+
+/*-----------------------@media----------------------------*/
+@media screen and (max-width: 600px) {
+	.f-ctrl {padding: 0 8px; font-size: 15px;}
+	.f-ctrl[data-size="xs"] {padding: 0 4px; font-size: 14px;}
+	.f-ctrl[data-size="sm"] {padding: 0 4px; font-size: 14px;}
+	.f-ctrl[data-size="lg"] {padding: 0 12px; font-size: 15px;}
+	.f-ctrl[data-size="xl"] {padding: 0 16px; font-size: 15px;}
+
+	textarea.f-ctrl {padding: 8px; font-size: 15px;}
+	textarea.f-ctrl[data-size="xs"] {padding: 8px;}
+	textarea.f-ctrl[data-size="sm"] {padding: 8px;}
+	textarea.f-ctrl[data-size="lg"] {padding: 12px; font-size: 16px;}
+	textarea.f-ctrl[data-size="xl"] {padding: 16px; font-size: 16px;}
+
+	select.f-ctrl {padding-left: 8px; padding-right: 28px; background-position: center right 8px; font-size: 15px;}
+	select.f-ctrl[data-size="xs"] {padding-left: 4px; padding-right: 28px; background-position: center right 4px; font-size: 14px;}
+	select.f-ctrl[data-size="sm"] {padding-left: 4px; padding-right: 28px; background-position: center right 4px; font-size: 14px;}
+	select.f-ctrl[data-size="lg"] {padding-left: 12px; padding-right: 32px; background-position: center right 8px; font-size: 15px;}
+	select.f-ctrl[data-size="xl"] {padding-left: 16px; padding-right: 40px; background-position: center right 16px; font-size: 15px;}
+}
+/* #endregion form-control (Input, Textarea) */
+
+/*===========================================================
+	@분류그룹 : Form > Checkbox, Radio
+===========================================================*/
+/* #region Checkbox, Radio */
+[class*="f-check"] {
+    --check-size: 20px;
+    --check-mark-size: 10px;
+    --check-accent: var(--color-lv1-60);
+    --check-disabled: var(--color-gray-40);
+}
+[class*="f-check"] {display: flex; position: relative; align-items: center; font-size: 10px;}
+[class*="f-check"] > input[type="checkbox"],
+[class*="f-check"] > input[type="radio"] {position: absolute; overflow: hidden; width: 1px; height: 1px; margin: -1px; clip: rect(0 0 0 0);}
+[class*="f-check"] > :is(span, label) {display: block; position: relative; padding-left: 28px; line-height: var(--check-size); font-weight: 400; font-size: 16px; color: var(--color-gray-70); cursor: pointer;}
+
+[class*="f-check"] > :is(span, label)::before {content:''; position: absolute; top: 0; left: 0; width: var(--check-size); height: var(--check-size); border: 1px solid var(--color-gray-30); border-radius: 4px; background-color: var(--color-white);}
+[class*="f-check"] > input[type="radio"] + :is(span, label)::before {border-radius: 100px;}
+
+[class*="f-check"] > input[type="checkbox"] + :is(span, label)::after {content:""; position:absolute; top: 5px; left: 5px; width: var(--check-mark-size); height: 7px; border-width: 0 0 2px 2px; border-style: solid; border-color: var(--color-white); opacity: 0; transform: rotate(-45deg); box-sizing: border-box;}
+[class*="f-check"] > input[type="radio"] + :is(span, label)::after {content:""; position:absolute; top: 5px; left: 5px; width: var(--check-mark-size); height: var(--check-mark-size); border-radius: 50%; background-color: var(--color-lv1-60); opacity: 0;}
+
+/*-----------------------@variation------------------------*/
+[class*="f-check"][data-size="sm"] > :is(span, label) {padding-left: 24px; line-height: 16px; font-size: 15px;}
+[class*="f-check"][data-size="sm"] > :is(span, label)::before {width: 16px; height: 16px;}
+[class*="f-check"][data-size="sm"] > input[type="checkbox"] + :is(span, label)::after {top: 5px; left: 5px; width: 7px; height: 5px;}
+[class*="f-check"][data-size="sm"] > input[type="radio"] + :is(span, label)::after {top: 4px; left: 4px; width: 8px; height: 8px;}
+
+[class*="f-check"][data-size="lg"] > :is(span, label) {padding-left: 32px; line-height: 24px; font-size: 19px;}
+[class*="f-check"][data-size="lg"] > :is(span, label)::before {width: 24px; height: 24px;}
+[class*="f-check"][data-size="lg"] > input[type="checkbox"] + :is(span, label)::after {top: 5px; left: 6px; width: 13px; height: 9px;}
+[class*="f-check"][data-size="lg"] > input[type="radio"] + :is(span, label)::after {top: 5px; left: 5px; width: 14px; height: 14px;}
+
+[class*="f-check"][class*="only"] {vertical-align: middle;}
+[class*="f-check"][class*="only"] > :is(span, label) {width: 20px; height: 20px; padding-left: 0;}
+[class*="f-check"][class*="only"][data-size="sm"] > :is(span, label) {width: 16px; height: 16px;}
+
+/* 인라인 */
+.f-check-inline {display: inline-flex;}
+
+/*-----------------------@interaction----------------------*/
+/* focused */
+[class*="f-check"] input[type="radio"]:focus ~ span,
+[class*="f-check"] input[type="radio"]:focus ~ label, 
+[class*="f-check"] input[type="checkbox"]:focus ~ span,
+[class*="f-check"] input[type="checkbox"]:focus ~ label {outline: 0;}
+
+[class*="f-check"] > :is(span, label)::before {transition: box-shadow .15s ease-in-out;}
+[class*="f-check"] input[type="radio"]:focus ~ span::before,
+[class*="f-check"] input[type="radio"]:focus ~ label::before, 
+[class*="f-check"] input[type="checkbox"]:focus ~ span::before,
+[class*="f-check"] input[type="checkbox"]:focus ~ label::before {box-shadow: 0 0 0 4px rgba(13, 110, 253, .25);}
+
+/* checked */
+[class*="f-check"] > input:checked + :is(span, label)::before {border-color: var(--check-accent);}
+[class*="f-check"] > input[type="checkbox"]:checked + :is(span, label)::before {background-color: var(--check-accent);}
+
+[class*="f-check"] > input:checked + :is(span, label)::after {opacity: 1;}
+
+/* disabled */
+[class*="f-check"] > input:disabled + :is(span, label) {color: var(--color-gray-50);}
+[class*="f-check"] > input:disabled + span::before,
+[class*="f-check"] > input:disabled + label::before,
+[class*="f-check"] > input:checked:disabled + span::before,
+[class*="f-check"] > input:checked:disabled + label::before {border-color: var(--check-disabled); background-color: #fafafa;}
+[class*="f-check"] > input[type="checkbox"]:checked:disabled + :is(span, label)::after {border-color: var(--check-disabled);}
+[class*="f-check"] > input[type="radio"]:checked:disabled + :is(span, label)::after {background-color: var(--check-disabled);}
+
+
+/* #endregion Checkbox, Radio */
+
+/*===========================================================
+	@분류그룹 : Form > Switch
+===========================================================*/
+/* #region Switch */
+[class*="f-switch"] {
+    --switch-height: 20px;
+    --switch-width: 34px;
+    --switch-accent: var(--color-lv1-60);
+}
+[class*="f-switch"] {display: block; position: relative; cursor: pointer; user-select: none;}
+[class*="f-switch"] > input[type="checkbox"] {position: absolute; overflow: hidden; width: 1px; height: 1px; margin: -1px; clip: rect(0 0 0 0);}
+[class*="f-switch"] > :is(span, label) {display: flex; position: relative; height: var(--switch-height); line-height: var(--switch-height); font-weight: inherit; font-size: 15px; color: #000; align-items: center; justify-content: space-between; gap: 8px;}
+[class*="f-switch"]:not([class*="switch-right"]) > :is(span, label)::before {content:""; display: block; width: var(--switch-width); height: var(--switch-height); border: 1px solid var(--color-gray-40); border-radius: 40px; background-color: #ffffff;}
+[class*="f-switch"]:not([class*="switch-right"]) > :is(span, label)::after {content: ""; position: absolute; top: calc(50% - 7px); left: 3px; width: 14px; height: 14px; border-radius: 50%; background-color: var(--color-gray-40); box-shadow: 0 0 4px 0 rgba(0,0,0,0.2);}
+
+/*-----------------------@variation------------------------*/
+[class*="f-switch-right"] > :is(span, label)::before {content: ""; position: absolute; top: calc(50% - 7px); right: 3px; width: 14px; height: 14px; border-radius: 50%; background-color: var(--color-gray-40); transform: translateX(-14px); box-shadow: 0 0 4px 0 rgba(0,0,0,0.2);}
+[class*="f-switch-right"] > :is(span, label)::after {content:""; display: block; width: var(--switch-width); height: var(--switch-height); border: 1px solid var(--color-gray-40); border-radius: 40px; background-color: #ffffff;}
+
+/* 인라인 */
+.f-switch-inline,
+.f-switch-right-inline {display: inline-block; vertical-align: middle;}
+
+/*-----------------------@interaction----------------------*/
+[class*="f-switch"] > :is(span, label) {transition: color 0.4s;}
+[class*="f-switch"] > span::before,
+[class*="f-switch"] > label::before,
+[class*="f-switch"] > span::after,
+[class*="f-switch"] > label::after {transition: border .15s, background .15s, transform .3s, box-shadow .15s ease-in-out;}
+
+/* focus */
+[class*="f-switch"] > input[type="checkbox"]:focus + :is(span, label) {outline: 0;}
+/* focus - 왼쪽 */
+[class*="f-switch"]:not([class*="switch-right"]) > input[type="checkbox"]:focus ~ :is(span, label)::before {border-color: var(--color-lv1-20); box-shadow: 0 0 0 4px rgba(13, 110, 253, .25);}
+[class*="f-switch"]:not([class*="switch-right"]) > input[type="checkbox"]:focus ~ :is(span, label)::after {background-color: var(--color-lv1-30);}
+/* focus - 오른쪽 */
+[class*="f-switch-right"] > input[type="checkbox"]:focus + :is(span, label) {outline: 0;}
+[class*="f-switch-right"] > input[type="checkbox"]:focus ~ :is(span, label)::before {background-color: var(--color-lv1-30);}
+[class*="f-switch-right"] > input[type="checkbox"]:focus ~ :is(span, label)::after {border-color: var(--color-lv1-20); box-shadow: 0 0 0 4px rgba(13, 110, 253, .25);}
+
+/* checked */
+[class*="f-switch"] > input[type="checkbox"]:checked + :is(span, label) {color: var(--switch-accent);}
+/* checked - 왼쪽 */
+[class*="f-switch"]:not([class*="switch-right"]) > input[type="checkbox"]:checked + :is(span, label)::before {border-color: var(--switch-accent); background-color: var(--switch-accent);}
+[class*="f-switch"]:not([class*="switch-right"]) > input[type="checkbox"]:checked + :is(span, label)::after {background-color: #ffffff; transform: translateX(14px);}
+/* checked - 오른쪽 */
+[class*="f-switch-right"] > input[type="checkbox"]:checked + :is(span, label)::before {background-color: #ffffff; transform: translateX(0);}
+[class*="f-switch-right"] > input[type="checkbox"]:checked + :is(span, label)::after {border-color: var(--switch-accent); background-color: var(--switch-accent);}
+/* #endregion Switch */

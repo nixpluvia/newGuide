@@ -1,0 +1,47 @@
+<!--
+  @title : 모달
+  @name : Modal
+  @group : 오버레이
+  @icon : panel-top-open
+  @order : 160
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>현재 화면에서 추가 정보를 확인하고 원래 작업으로 돌아갑니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>안내 창</h2>
+  <p>버튼을 눌러 모달을 열고 닫아 보세요.</p>
+  <div data-preview>
+    <button type="button" class="btn" data-level="1" data-modal-open="noticeBox">안내 보기</button>
+    <div class="modal" id="noticeBox" data-modal="noticeBox" data-size="sm" role="dialog" aria-modal="true" aria-labelledby="noticeTitle">
+      <div class="modal-con">
+        <div class="con-head"><h2 class="tit" id="noticeTitle">신청 안내</h2></div>
+        <div class="con-body">신청 결과는 이메일로 보내드립니다.</div>
+        <button type="button" class="btn-close" data-s="white" data-modal-close="noticeBox">닫기</button>
+      </div>
+    </div>
+  </div>
+  <script data-preview-js>
+    cui.modal();
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>data-modal</dt>
+      <dd>열기 버튼, 모달 본체, 닫기 버튼에서 같은 이름을 사용합니다.</dd>
+    </div>
+    <div>
+      <dt>키보드</dt>
+      <dd>Escape로 닫거나 Tab으로 내부의 버튼을 탐색할 수 있습니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

@@ -1,0 +1,220 @@
+/*===========================================================
+	@분류그룹 : Components > Form
+===========================================================*/
+/* #region Form */
+/* #endregion Form */
+
+/*===========================================================
+	@분류그룹 : Form > Table
+===========================================================*/
+/* #region Table */
+.table {
+    --table-cell-padding: 8px 16px;
+    --table-line: var(--color-gray-30);
+    --table-surface: var(--color-white);
+}
+.table {width: 100%; border-top: 2px solid #000; background-color: #fff;}
+.table caption {overflow: hidden !important; position: absolute !important; width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important; border: 0 !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important;}
+.table tr th {padding: var(--table-cell-padding); border-bottom: 1px solid var(--table-line); background-color: var(--table-surface); font-weight: 700; font-size: 17px; text-align: center; color: var(--color-black);}
+.table tr td {padding: var(--table-cell-padding); border-bottom: 1px solid var(--table-line); background-color: var(--table-surface); font-weight: 400; font-size: 17px; text-align: center; color: var(--color-black); word-break: keep-all; overflow-wrap: break-word;}
+
+.scroll-table {
+    --scroll-table-hint-width: 230px;
+    --scroll-table-hint-bg: var(--color-lv1-10);
+}
+.scroll-table {display: block; overflow-x: auto; overflow-y: hidden; position: relative;}
+.scroll-table::before {content: "좌우로 슬라이드 해보세요."; display: none; max-width: 80%; width: var(--scroll-table-hint-width); margin: 0 auto 12px; padding: 8px 16px 8px 40px; border-radius: 100px; background-color: var(--scroll-table-hint-bg); background-image: url(@@root/images/site/kor/common/i_swipe.svg); background-repeat: no-repeat; background-size: 20px; background-position: 16px center; text-align: center;}
+
+.scroll-table .scroll-guide {display: none; position: absolute; top: 0; left: 0; width: 100%; height: 100%; padding: 16px; background: url(@@root/images/site/kor/common/bg_scroll.png) no-repeat center / 145px; text-indent: -9999px;}
+
+/* .scroll-table .table-box {display: block; overflow-x: auto; overflow-y: hidden;} */
+/*-----------------------@variation------------------------*/
+.table.layout-fixed {table-layout: fixed;}
+
+/* Size */
+.table[data-size="xs"] tr :is(th, td) {padding: 2px 4px; font-size: 15px;}
+.table[data-size="sm"] tr :is(th, td) {padding: 4px 8px; font-size: 15px;}
+.table[data-size="lg"] tr :is(th, td) {padding: 12px 20px; font-size: 19px;}
+
+.table :is(th, td).xs {width: 6%;}
+.table :is(th, td).sm {width: 8%;}
+.table :is(th, td).md {width: 12%;}
+.table :is(th, td).lg {width: 16%;}
+.table :is(th, td).xl {width: 20%;}
+
+/* Align */
+.table.th-left tr th {text-align: left;}
+.table.td-left tr td {text-align: left;}
+.table.th-right tr th {text-align: right;}
+.table.td-right tr td {text-align: right;}
+.table.th-center tr th {text-align: center;}
+.table.td-center tr td {text-align: center;}
+.table.left tr :is(th, td) {text-align: left;}
+.table.right tr :is(th, td) {text-align: right;}
+.table tr :is(th, td).left {text-align: left;}
+.table tr :is(th, td).right {text-align: right;}
+
+.table.vrt-top tr td {vertical-align: top;}
+.table.vrt-center tr td {vertical-align: middle;}
+
+/* Head Type */
+.table[data-s~="head-a"] thead tr :is(th, td) {background-color: var(--color-lv1-5); color: var(--color-black);}
+.table[data-s~="head-b"] thead tr :is(th, td) {background-color: var(--color-black); color: var(--color-white);}
+.table[data-s~="head-c"] thead tr:last-child :is(th, td) {border-bottom: 2px solid var(--color-black);}
+
+/* Line */
+.table tr :is(th, td).bl {border-left: 1px solid var(--table-line);}
+.table tr :is(th, td).br {border-right: 1px solid var(--table-line);}
+/* 안쪽 라인 */
+.table[data-s*="border-inside"] tr :is(th, td) + :is(th, td) {border-left: 1px solid var(--table-line);}
+/* 양방향 라인 */
+.table[data-s*="border-both"] tr :is(th, td) + :is(th, td) {border-left: 1px solid var(--table-line);}
+
+.table[data-s*="border-both"] tr :is(th, td):first-child {border-left: 1px solid var(--table-line);}
+.table[data-s*="border-both"] tr :is(th, td):last-child {border-right: 1px solid var(--table-line);}
+
+/* 반응형 스타일 */
+.table[data-s*="media-vert"] td .th {display: none;}
+.table[data-s*="media-hrzn"] td .th {display: none;}
+
+/*-----------------------@interaction----------------------*/
+.table[data-s~="hover-a"] tr:is(:hover, :focus-within) td {background-color: var(--color-lv1-5);}
+.table[data-s~="hover-b"] tr:is(:hover, :focus-within) td {background-color: var(--color-lv2-5);}
+.table[data-s~="hover-c"] tr:is(:hover, :focus-within) td {background-color: #FFFBEC;}
+.table[data-s~="hover-indie"] tr td:is(:hover, :focus-within) {background-color: var(--color-lv1-5);}
+
+/*-----------------------@media----------------------------*/
+@media screen and (max-width: 1024px){
+	.scroll-table[data-size="lg"]::before {display: block;}
+	.scroll-table[data-size="lg"] .table {width: 1200px;}
+}
+@media screen and (max-width: 768px){
+	.scroll-table:not([data-size])::before {display: block;}
+	.scroll-table:not([data-size]) .table {width: 1024px;}
+
+	/* 한 줄 출력형태 */
+    .table[data-s*="media"] {display: block; text-align: left;}
+    .table[data-s*="media"] tbody {display: block;}
+    .table[data-s*="media"] thead {display: none;}
+    .table[data-s*="media"] tr {display: block;}
+    .table[data-s*="media"] tr td {display: block; padding: 8px; border: 0; border-bottom: 1px solid var(--color-gray-30); text-align: left;}
+    .table[data-s*="media"] tr td:last-child {border-bottom-color: var(--color-gray-50);}
+    .table[data-s~="media-hrzn"] tr .th {display: block; margin-left: -8px; padding: 0 0 8px; border: 0; background-color: #fff; font-weight: 700; font-size: 16px;}
+	.table[data-s~="media-vert"] tr th {display: block; margin-left: -8px; padding: 0 0 8px; border: 0; background-color: #fff; font-weight: 700; font-size: 16px;}
+
+    /* 한 줄 출력형태 - 제목 가로형 */
+	.table[data-s~="media-hrzn"].col-row tr td,
+	.table[data-s~="media-hrzn"] tr td.col-row {display: flex; align-items: center;}
+    .table[data-s~="media-hrzn"] tr td.col-row .th {min-width: 80px; padding-bottom: 0; flex-shrink: 0;}
+	.table[data-s~="media-vert"].col-row tr,
+	.table[data-s~="media-vert"] tr.col-row {display: flex; align-items: center;}
+	.table[data-s~="media-vert"] tr.col-row th {min-width: 80px; padding-bottom: 0; flex-shrink: 0;}
+}
+@media screen and (max-width: 600px){
+	.scroll-table[data-size="sm"]::before {display: block;}
+	.scroll-table[data-size="sm"] .table {width: 768px;}
+}
+@media screen and (max-width: 390px){
+	.scroll-table[data-size="xs"]::before {display: block;}
+	.scroll-table[data-size="xs"] .table {width: 600px;}
+}
+
+
+/* #endregion Table */
+
+/*===========================================================
+	@분류그룹 : Form > Table > header fixed (헤딩 고정용)
+===========================================================*/
+/* #region header fixed (헤딩 고정용) */
+table.table-header-fixed {
+    --fixed-table-font-size: 15px;
+}
+table.table-header-fixed {display: block; height: 100%; font-size: var(--fixed-table-font-size);}
+table.table-header-fixed thead {display: block;}
+table.table-header-fixed tbody {display: block; overflow-x: hidden; overflow-y: auto; height: calc(100% - 39px);}
+table.table-header-fixed tr {display: table; table-layout: fixed; width: 100%;}
+table.table-header-fixed tr :is(th, td) {padding: 8px; border-left: 0; font-size: inherit;}
+table.table-header-fixed tr th {font-weight: 500; color: var(--color-gray-90);}
+table.table-header-fixed tr td {font-weight: 500; color: var(--color-gray-80); word-break: keep-all; overflow-wrap: break-word;}
+table.table-header-fixed tr .xs {width: 60px;}
+table.table-header-fixed tr .sm {width: 80px;}
+table.table-header-fixed tr .md {width: 120px;}
+table.table-header-fixed tr .lg {width: 160px;}
+table.table-header-fixed tr .xl {width: 180px;}
+table.table-header-fixed tr .th {display: none;}
+
+
+
+/* #endregion header fixed (헤딩 고정용) */
+
+/*===========================================================
+	@분류그룹 : Form > Table > 반응형 테이블
+===========================================================*/
+/* #region 반응형 테이블 */
+.media-table {
+    --media-table-line: #eeeeee;
+    --media-table-head-padding: 16px 10px;
+    --media-table-accent: var(--color-lv1-60);
+}
+.media-table {margin-top: 20px; border-top: 2px solid #333; border-bottom: 1px solid var(--media-table-line);}
+.media-table ul {display: table; table-layout: fixed; width: 100%; border-collapse: collapse; border-spacing:0;}
+.media-table ul li {display: table-row; position: relative; border-bottom: 1px solid var(--media-table-line);}
+.media-table ul li:last-child{border-bottom:0;}
+
+.media-table ul li p,
+.media-table ul li > div,
+.media-table ul li .subject,
+.media-table ul li.thead strong {display: table-cell; padding: var(--media-table-head-padding); line-height: 1.2; font-weight: 500; font-size: 17px; color: var(--color-gray-80); text-align: center; vertical-align: middle;}
+.media-table ul li strong {font-weight: inherit;}
+
+/*-----------------------@variation------------------------*/
+/* align */
+.media-table ul li .center {text-align: center;}
+.media-table ul li .left {text-align: left;}
+.media-table ul li .right {text-align: right;}
+
+/* size */
+.media-table ul li .auto {width: auto;}
+.media-table ul li .xxs {width: 40px;}
+.media-table ul li .xs {width: 70px;}
+.media-table ul li .md {width: 90px;}
+.media-table ul li .lg {width: 120px;}
+.media-table ul li .xl {width: 160px;}
+.media-table ul li .xxl {width: 200px;}
+
+/*헤드 항목*/
+.media-table ul li.thead {border-bottom: 1px solid #C6CFE2; background-color: #F7F8FB;}
+
+/*제목부분*/
+.media-table ul li .subject a {display: block;}
+.media-table ul li .subject a strong {display: inline-block;}
+
+/*-----------------------@interaction----------------------*/
+.media-table ul li,
+.media-table ul li > div,
+.media-table ul li p {transition: all 0.3s ease;}
+
+.media-table ul li .subject a:hover strong {text-decoration: underline; color: var(--media-table-accent);}
+
+/*-----------------------@media----------------------------*/
+@media screen and (max-width:840px){
+    .media-table ul {display: block;}
+    .media-table ul li {display: flex; flex-wrap: wrap; align-items: center; gap: 12px;}
+    .media-table ul li.thead {display:none;}
+
+    /* 구분 라인 */
+    .media-table ul li {width: 100%; padding: 16px 0;}
+    .media-table ul li > div,
+    .media-table ul li p:not(.subject) {display: block; width: auto; padding: 0; font-size: 13px;}
+
+    /*제목부분*/
+    .media-table ul li .subject {display: block; width: 100%; padding: 0; font-size: 16px;}
+    .media-table ul li .subject a strong {overflow: hidden; position: relative; width: auto; max-width: 100%; line-height: 24px; white-space: nowrap; text-overflow: ellipsis; vertical-align: middle;}
+}
+
+
+
+
+
+
+/* #endregion 반응형 테이블 */

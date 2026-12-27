@@ -1,0 +1,50 @@
+<!--
+  @title : 숫자 표시
+  @name : Number
+  @group : 유틸리티
+  @icon : type
+  @order : 260
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>금액이나 수량을 읽기 쉽게 표시합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>천 단위 구분</h2>
+  <p>금액을 입력하면 구분 기호가 적용됩니다.</p>
+  <div data-preview>
+    <div>
+      <label for="amount">금액</label>
+      <input class="f-ctrl" type="text" inputmode="numeric" maxlength="12" id="amount" value="125000">
+      <output for="amount" id="price"></output>
+    </div>
+  </div>
+  <script data-preview-js>
+    const amount = document.querySelector('#amount');
+    function displayPrice() {
+      const digits = core.onlynumber(amount.value);
+      document.querySelector('#price').textContent = digits ? core.comma(digits) + '원' : '';
+    }
+    amount.addEventListener('input', displayPrice);
+    displayPrice();
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>core.onlynumber()</dt>
+      <dd>숫자만 추출합니다. 음수와 소수에는 사용하지 마세요.</dd>
+    </div>
+    <div>
+      <dt>core.comma()</dt>
+      <dd>브라우저의 언어 설정에 따라 자릿수를 구분합니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

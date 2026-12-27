@@ -1,0 +1,41 @@
+<!--
+  @title : 플로팅 도움말
+  @name : Floating
+  @group : 오버레이
+  @icon : circle-help
+  @order : 210
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>마우스를 올린 요소 옆에 짧은 도움말을 띄웁니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>도움말 표시</h2>
+  <p>버튼에 마우스를 올려 보세요.</p>
+  <div data-preview>
+    <button type="button" class="btn" data-floating-trigger="tip" aria-describedby="help">도움말</button>
+    <span class="badge" id="help" data-floating-target="tip" data-position="center" data-level="4">영업일 기준 3일이 걸려요.</span>
+  </div>
+  <script data-preview-js>
+    cui.floating.init();
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>data-position</dt>
+      <dd>left, center, right로 위치를 지정합니다.</dd>
+    </div>
+    <div>
+      <dt>접근성</dt>
+      <dd>마우스 오버를 사용하므로 필수 안내는 본문에도 작성하세요.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

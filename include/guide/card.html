@@ -1,0 +1,21 @@
+<template id="example-card">
+  <div class="g-card">
+    <div class="g-controls">
+      <strong><i data-icon="eye"></i>미리보기</strong>
+      <div class="g-options"></div>
+      <button class="g-tool reset" title="초기화" aria-label="예시 초기화"><i data-icon="rotate-ccw"></i></button>
+    </div>
+    <div class="g-stage"></div>
+    <div class="g-code">
+      <div class="g-codebar">
+        <button data-lang="markup" aria-pressed="true"><i data-icon="code-xml"></i>HTML</button>
+        <button data-lang="javascript" aria-pressed="false">JavaScript</button>
+        <div class="g-actions">
+          <button class="full">전체 복사</button>
+          <button class="copy"><i data-icon="copy"></i><span>태그 복사</span></button>
+        </div>
+      </div>
+      <pre tabindex="0" aria-label="사용 코드"><span aria-hidden="true"></span><code></code></pre>
+    </div>
+  </div>
+</template>

@@ -1,0 +1,47 @@
+<!--
+  @title : 이미지 비율
+  @name : Image
+  @group : 유틸리티
+  @icon : image
+  @order : 250
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>가로가 세로보다 긴 이미지에 wide 클래스를 붙입니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>가로 이미지 판별</h2>
+  <p>아래 결과는 실제 이미지의 원본 비율을 읽어 표시합니다.</p>
+  <div data-preview>
+    <img id="photo" width="128" alt="가로 이미지 예시" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='72'%3E%3Crect width='128' height='72' rx='8' fill='%23e2e8ff'/%3E%3Ccircle cx='94' cy='22' r='10' fill='%23ff9944'/%3E%3Cpath d='M0 70L40 20L78 70L100 42L128 70' fill='%236453dd'/%3E%3C/svg%3E">
+    <output id="ratio"></output>
+  </div>
+  <script data-preview-js>
+    const photo = document.querySelector('#photo');
+    function inspectImage() {
+      cui.findWideImg(photo);
+      document.querySelector('#ratio').textContent = photo.classList.contains('wide') ? '가로 이미지' : '세로 또는 정사각형';
+    }
+    if (photo.complete) inspectImage();
+    else photo.addEventListener('load', inspectImage);
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>findWideImg</dt>
+      <dd>이미지 로딩이 끝난 뒤 선택자나 이미지 요소를 전달합니다.</dd>
+    </div>
+    <div>
+      <dt>imgError</dt>
+      <dd>불러오기에 실패한 이미지와 대체 파일 주소를 cui.imgError(요소, 주소)로 전달하세요.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

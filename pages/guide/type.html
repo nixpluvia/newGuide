@@ -1,0 +1,42 @@
+<!--
+  @title : 타이포그래피
+  @name : Typography
+  @group : 기본 스타일
+  @icon : type
+  @order : 30
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>제목과 본문에 맞는 글자 크기 및 굵기를 선택합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>제목과 본문</h2>
+  <p>같은 제목이라도 문서 구조와 시각적 크기를 따로 지정할 수 있습니다.</p>
+  <div data-preview>
+    <div>
+      <h2 class="tit-head-sm">새로운 소식</h2>
+      <h3 class="tit-lg">서비스 이용 안내</h3>
+      <p class="txt-md">변경된 내용을 확인해 주세요.</p>
+      <p class="txt-sm">마지막 수정일 2026. 05. 12.</p>
+    </div>
+  </div>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>tit-head-*</dt>
+      <dd>페이지나 섹션의 제목입니다. 제목 단계는 h1~h6의 문서 순서에 맞추세요.</dd>
+    </div>
+    <div>
+      <dt>txt-*</dt>
+      <dd>본문 크기입니다. 좁은 화면에서는 반응형 규칙이 적용됩니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

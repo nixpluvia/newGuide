@@ -1,0 +1,42 @@
+<!--
+  @title : 토스트
+  @name : Toast
+  @group : 오버레이
+  @icon : bell
+  @order : 180
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>작업 결과를 화면 한쪽에 잠시 표시합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>작업 결과 알림</h2>
+  <p>버튼을 누르면 잠시 후 사라지는 알림이 표시됩니다.</p>
+  <div data-preview>
+    <button type="button" class="btn" id="saveItem" data-level="1">저장 완료 알림</button>
+  </div>
+  <script data-preview-js>
+    document.querySelector('#saveItem').onclick = () => {
+      cui.toast.action({title: '저장 완료', message: '변경 내용을 저장했습니다.', status: 'info'});
+    };
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>#wrap</dt>
+      <dd>페이지에 이미 있는 #wrap 안에 버튼을 두세요. 중복된 래퍼는 만들지 않습니다.</dd>
+    </div>
+    <div>
+      <dt>status</dt>
+      <dd>info와 success는 각각 파랑과 초록으로 표시됩니다. warning은 노랑, error는 빨강으로 표시하며 두 색상은 토스트 안에서만 정의합니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

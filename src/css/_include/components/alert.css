@@ -1,0 +1,69 @@
+/*===========================================================
+	@분류그룹 : Overlay > 알림창
+===========================================================*/
+/* #region 알림창 */
+.custom-alert {
+    --alert-width: 450px;
+    --alert-padding: 40px;
+    --alert-radius: 12px;
+    --alert-icon-size: 60px;
+    --alert-backdrop: rgba(0,0,0,0.8);
+    --alert-gap: 8px;
+}
+.custom-alert {display: flex; overflow-x: auto; overflow-y: hidden; position: fixed; top: 0; left: 0; z-index: 999; width: 100%; height: 100%; padding: 20px;}
+.custom-alert::before {content:""; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: var(--alert-backdrop);}
+.custom-alert > .in {display: block; overflow: hidden; position: relative; max-width: var(--alert-width); width: 100%; max-height: 100%; margin: auto; padding: var(--alert-padding); border-radius: var(--alert-radius); background-color: #fff; flex-direction: column;}
+.custom-alert > .in::before {content:""; display: block; width: var(--alert-icon-size); height: var(--alert-icon-size); margin: 0 auto 20px; font-size: var(--alert-icon-size); background: url(@@root/images/site/kor/common/alert-sprite.png) no-repeat; background-size: 3em;}
+.custom-alert > .in .con {display: block; line-height: 1.4; font-weight: 500; font-size: 18px; color: var(--color-gray-80); text-align: center;}
+.custom-alert > .in .btns {display: flex; margin-top: 30px; gap: var(--alert-gap); justify-content: center}
+.custom-alert > .in .btns .btn {min-width: 104px;}
+
+.custom-alert[data-type="alert"] > .in::before {background-position: left 0 center;}
+.custom-alert[data-type="confirm"] > .in::before {background-position: left -1em center;}
+.custom-alert[data-type="warning"] > .in::before {background-position: left -2em center;}
+
+/*-----------------------@interaction----------------------*/
+.custom-alert .in {animation: alert-open .3s ease-out;}
+.custom-alert > .in::before,
+.custom-alert[data-type="alert"] > .in::before {animation: alert-jello .5s .2s;}
+.custom-alert[data-type="confirm"] > .in::before {animation: alert-wobble .5s .2s ease-in-out both;}
+.custom-alert[data-type="warning"] > .in::before {animation: alert-shake .5s .2s;}
+
+@keyframes alert-open {
+	0% {transform: scale(0.7);}
+	45% {transform: scale(1.05);}
+	80% {transform: scale(0.95);}
+	100% {transform: scale(1);}
+}
+@keyframes alert-shake {
+	0%,
+	100% {transform: translateX(0);}
+	10%,
+	30%,
+	50%,
+	70% {transform: translateX(-3px);}
+	20%,
+	40%,
+	60% {transform: translateX(3px);}
+	80% {transform: translateX(1px);}
+	90% {transform: translateX(-1px);}
+}
+@keyframes alert-jello {
+  0% {transform: scale3d(1, 1, 1);}
+  30% {transform: scale3d(1.15, 0.85, 1);}
+  40% {transform: scale3d(0.85, 1.15, 1);}
+  50% {transform: scale3d(1.05, 0.95, 1);}
+  65% {transform: scale3d(0.95, 1.05, 1);}
+  75% {transform: scale3d(1.05, 0.95, 1);}
+  100% {transform: scale3d(1, 1, 1);}
+}
+@keyframes alert-wobble {
+  0%,
+  100% {transform: translateY(0) rotate(0);transform-origin: 50% 50%;}
+  15% {transform: translateX(-7.5px) rotate(-6deg);}
+  30% {transform: translateX(3.75px) rotate(6deg);}
+  45% {transform: translateX(-3.75px) rotate(-3.6deg);}
+  60% {transform: translateX(2.25px) rotate(2.4deg);}
+  75% {transform: translateX(-1.5px) rotate(-1.2deg);}
+}
+/* #endregion 알림창 */

@@ -1,0 +1,146 @@
+/*===========================================================
+	@분류그룹 : Components > Expression
+===========================================================*/
+/* #region Expression */
+/* #endregion Expression */
+
+/*===========================================================
+	@분류그룹 : Expression > Buttons
+===========================================================*/
+/* #region Buttons */
+.btn {
+    --btn-height: 40px;
+    --btn-padding-x: 15px;
+    --btn-radius: 10px;
+    --btn-surface: #E9ECF0;
+    --btn-color: #596D80;
+    --btn-primary: var(--color-lv1-60);
+}
+.btn {display: inline-flex; height: var(--btn-height); padding: 0 var(--btn-padding-x); border: 1px solid var(--btn-surface); border-radius: var(--btn-radius); background-color: var(--btn-surface); line-height: 1; font-weight: 600; font-size: 16px; color: var(--btn-color); text-align: center; cursor: pointer; align-items: center; justify-content: center;}
+.btn > span {display: inline-block;}
+.btn:link, .btn:visited, .btn:active, .btn:hover, .btn:focus {color: inherit;}
+.btn.underline {text-decoration: underline;}
+
+/*-----------------------@variation------------------------*/
+/* size */
+.btn[data-size="xs"] {height: 24px; padding: 0 3px; border-radius: 4px; font-size: 15px;}
+.btn[data-size="sm"] {height: 36px; padding: 0 7px; border-radius: 6px; font-size: 15px;}
+.btn[data-size="lg"] {height: 44px; padding: 0 19px; font-size: 17px;}
+.btn[data-size="xl"] {height: 48px; padding: 0 19px; font-weight: 600; font-size: 17px;}
+.btn[data-s~="fill"] {display: flex; width: 100%; justify-content: center;}
+/* hierarchy */
+.btn[data-level="1"] {border-color: var(--btn-primary); background-color: var(--btn-primary); color: var(--color-white);}
+.btn[data-level="2"] {border-color: var(--color-lv2-50); background-color: var(--color-lv2-50); color: var(--color-white);}
+.btn[data-level="3"] {border-color: var(--color-lv3-50); background-color: var(--color-lv3-50); color: var(--color-white);}
+.btn[data-level="4"] {border-color: #4E5968; background-color: #4E5968; color: var(--color-white);}
+/* outline */
+.btn[data-s*="outline"] {border-color: rgba(0,0,0,0.4); background-color: var(--color-white); color: #353535;}
+.btn[data-s*="outline"][data-level="1"] {border-color: var(--color-lv1-50); background-color: var(--color-white); color: var(--color-lv1-50);}
+.btn[data-s*="outline"][data-level="2"] {border-color: var(--color-lv2-50); background-color: var(--color-white); color: var(--color-lv2-50);}
+.btn[data-s*="outline"][data-level="3"] {border-color: var(--color-lv3-50); background-color: var(--color-white); color: var(--color-lv3-50);}
+.btn[data-s*="outline"][data-level="4"] {border-color: #4E5968; background-color: var(--color-white); color: var(--color-black);}
+/* shadow */
+.btn[data-s*="shadow"] {box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.10);}
+
+/*-----------------------@interaction----------------------*/
+.btn {transition: border 0.3s, background 0.3s, color 0.3s, box-shadow .15s ease-in-out;}
+.btn:focus,
+.btn:hover {border-color: var(--color-lv1-50); background-color: var(--color-lv1-50); color: #fff;}
+.btn:focus {outline: 0; box-shadow: 0 0 0 4px rgba(13, 110, 253, .25);}
+
+/* hierarchy */
+.btn[data-level="1"]:is(:hover, :focus) {border-color: var(--color-lv1-50); background-color: var(--color-lv1-50);}
+.btn[data-level="2"]:is(:hover, :focus) {border-color: var(--color-lv2-60); background-color: var(--color-lv2-60);}
+.btn[data-level="3"]:is(:hover, :focus) {border-color: var(--color-lv3-60); background-color: var(--color-lv3-60);}
+.btn[data-level="4"]:is(:hover, :focus) {border-color: var(--color-gray-80); background-color: var(--color-gray-80);}
+
+/* outline */
+.btn[data-s*="outline"]:is(:hover, :focus) {border-color: var(--color-lv1-40); background-color: var(--color-lv1-5); color: var(--btn-primary);}
+.btn[data-s*="outline"][data-level="1"]:is(:hover, :focus) {border-color: var(--color-lv1-50); background-color: var(--color-lv1-50); color: var(--color-white);}
+.btn[data-s*="outline"][data-level="2"]:is(:hover, :focus) {border-color: var(--color-lv2-50); background-color: var(--color-lv2-50); color: var(--color-white);}
+.btn[data-s*="outline"][data-level="3"]:is(:hover, :focus) {border-color: var(--color-lv3-50); background-color: var(--color-lv3-50); color: var(--color-white);}
+.btn[data-s*="outline"][data-level="4"]:is(:hover, :focus) {border-color: var(--color-gray-80); background-color: var(--color-gray-80); color: var(--color-white);}
+
+/* accessbility */
+.btn[data-level="1"]:focus {box-shadow: 0 0 0 4px rgba(13, 110, 253, .25);}
+.btn[data-level="2"]:focus {box-shadow: 0 0 0 4px rgba(0, 54, 117, .25);}
+.btn[data-level="3"]:focus {box-shadow: 0 0 0 4px rgba(231, 24, 37, .25);}
+.btn[data-level="4"]:focus {box-shadow: 0 0 0 4px rgba(128, 128, 128, .25);}
+/* #endregion Buttons */
+
+/*===========================================================
+	@분류그룹 : Expression > Buttons > 공용 닫기 버튼
+===========================================================*/
+/* #region 공용 닫기 버튼 */
+.btn-close {
+    --btn-close-size: 24px;
+}
+.btn-close {display:block; position: relative; width: var(--btn-close-size); height: var(--btn-close-size); font-size: 0; background-color: transparent;}
+.btn-close::before,
+.btn-close::after {content:""; position: absolute; top: 50%; left: 50%; width: 70%; height: 2px; background-color: #000000;}
+.btn-close::before {transform: translate(-50%, -50%) rotate(45deg); transform-origin: center;}
+.btn-close::after {transform: translate(-50%, -50%) rotate(-45deg); transform-origin: center;}
+
+/*-----------------------@variation------------------------*/
+/* size */
+.btn-close[data-size="xs"] {width: 16px; height: 16px;}
+.btn-close[data-size="sm"] {width: 20px; height: 20px;}
+.btn-close[data-size="lg"] {width: 32px; height: 32px;}
+.btn-close[data-size="xl"] {width: 40px; height: 40px;}
+
+/* fill */
+.btn-close[data-s*="fill"]::before,
+.btn-close[data-s*="fill"]::after {width: 100%;}
+
+/* color */
+.btn-close[data-s*="white"]::before,
+.btn-close[data-s*="white"]::after {background-color: #fff;}
+
+/*-----------------------@interaction----------------------*/
+.btn-close::before,
+.btn-close::after {transition: transform 0.3s;}
+.btn-close:is(:hover, :focus-visible)::before {transform: translate(-50%, -50%) rotate(30deg);}
+.btn-close:is(:hover, :focus-visible)::after {transform: translate(-50%, -50%) rotate(-30deg);}
+
+
+/* #endregion 공용 닫기 버튼 */
+
+/*===========================================================
+	@분류그룹 : Expression > Badge
+===========================================================*/
+/* #region Badge */
+.badge {
+    --badge-padding: 8px;
+    --badge-radius: 6px;
+    --badge-surface: var(--color-lv2-5);
+    --badge-color: var(--color-lv1-60);
+}
+.badge {display: inline-flex; padding: var(--badge-padding); border: 1px solid var(--badge-surface); border-radius: var(--badge-radius); background-color: var(--badge-surface); line-height: 1; font-weight: 500; font-size: 17px; text-align: center; color: var(--badge-color); align-items: center;}
+
+/*-----------------------@variation------------------------*/
+/* size */
+.badge[data-size="xs"] {padding: 2px 4px; border-radius: 4px; font-size: 13px;}
+.badge[data-size="sm"] {padding: 4px 8px; border-radius: 4px; font-size: 15px;}
+.badge[data-size="lg"] {padding: 10px 12px; font-size: 19px;}
+
+/* hierarchy */
+.badge[data-level="1"] {background-color: var(--color-lv1-60); color: var(--color-white);}
+.badge[data-level="2"] {background-color: var(--color-lv2-50); color: var(--color-white);}
+.badge[data-level="3"] {background-color: var(--color-lv3-50); color: var(--color-white);}
+.badge[data-level="4"] {background-color: var(--color-gray-70); color: var(--color-white);}
+
+/* system color */
+
+/* outline */
+.badge[data-s*="outline"] {border-color: var(--color-lv1-60); background-color: var(--color-white); color: var(--color-lv1-60);}
+.badge[data-s*="outline"][data-level="1"] {border-color: var(--color-lv1-60); background-color: var(--color-white); color: var(--color-lv1-60);}
+.badge[data-s*="outline"][data-level="2"] {border-color: var(--color-lv2-50); background-color: var(--color-white); color: var(--color-lv2-50);}
+.badge[data-s*="outline"][data-level="3"] {border-color: var(--color-lv3-50); background-color: var(--color-white); color: var(--color-lv3-50);}
+.badge[data-s*="outline"][data-level="4"] {border-color: var(--color-gray-70); background-color: var(--color-white); color: var(--color-gray-70);}
+
+/* outline */
+.badge[data-s*="round"] {min-width: 32px; height: 32px; padding: 4px 8px; border-radius: 9999px; justify-content: center;}
+.badge[data-s*="round"][data-size="xs"] {min-width: 24px; height: 24px; padding: 4px;}
+.badge[data-s*="round"][data-size="sm"] {min-width: 28px; height: 28px; padding: 4px 8px;}
+.badge[data-s*="round"][data-size="lg"] {min-width: 40px; height: 40px; padding: 4px 12px;}
+/* #endregion Badge */

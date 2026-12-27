@@ -1,0 +1,68 @@
+<!--
+  @title : 체크박스와 라디오
+  @name : Selection
+  @group : 입력과 선택
+  @icon : square-check-big
+  @order : 130
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>여러 개를 선택할 때는 체크박스, 하나만 고를 때는 라디오를 사용합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>전체 선택</h2>
+  <p>전체 선택을 누르거나 항목별로 선택해 보세요.</p>
+  <div data-preview>
+    <div data-check-wrap="terms">
+      <div class="f-check-inline">
+        <input type="checkbox" id="term0" data-check-all="terms">
+        <label for="term0">전체 선택</label>
+      </div>
+      <div class="f-check-inline">
+        <input type="checkbox" id="term1" data-check="terms">
+        <label for="term1">이용약관</label>
+      </div>
+      <div class="f-check-inline">
+        <input type="checkbox" id="term2" data-check="terms">
+        <label for="term2">개인정보 수집</label>
+      </div>
+    </div>
+  </div>
+  <script data-preview-js>
+    cui.checkAll();
+  </script>
+</section>
+
+<section class="g-example">
+  <h2>단일 선택</h2>
+  <p>수신 방법을 하나만 고릅니다.</p>
+  <div data-preview>
+    <div class="f-check-inline">
+      <input type="radio" id="mail" name="channel" value="mail" checked>
+      <label for="mail">이메일</label>
+    </div>
+    <div class="f-check-inline">
+      <input type="radio" id="sms" name="channel" value="sms">
+      <label for="sms">문자</label>
+    </div>
+  </div>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>data-check-all / data-check</dt>
+      <dd>전체 선택과 개별 항목에 같은 이름을 지정합니다.</dd>
+    </div>
+    <div>
+      <dt>name</dt>
+      <dd>같은 라디오 그룹의 name은 같게, 각 요소의 id는 다르게 지정합니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

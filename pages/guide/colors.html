@@ -1,0 +1,41 @@
+<!--
+  @title : 색상
+  @name : Colors
+  @group : 기본 스타일
+  @icon : palette
+  @order : 20
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>공통 스타일에 선언된 팔레트와 현재 색상 값을 확인합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>색상 팔레트</h2>
+  <p>lv 숫자가 낮을수록 메인 컬러에 가깝습니다. 색상 칩을 누르면 변수 이름이 복사됩니다.</p>
+  <div data-preview class="wide" data-palette=" 아래 태그는 --color-lv1-60 색상을 사용하는 배지입니다.">
+    <span class="badge" data-level="1">접수 완료</span>
+  </div>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>변수 이름</dt>
+      <dd>--color-lv1-50에서 lv1은 색상 계열의 우선순위, 50은 해당 계열의 명도 단계입니다. 기본 파랑은 lv1-60, 초록은 lv2-50, 주황은 lv3-50을 사용합니다.</dd>
+    </div>
+    <div>
+      <dt>중립 색상</dt>
+      <dd>회색은 --color-gray-50처럼 표기하고 흰색과 검은색은 --color-white, --color-black을 사용합니다.</dd>
+    </div>
+    <div>
+      <dt>사용 범위</dt>
+      <dd>컴포넌트는 공통 색상을 기본값으로 사용합니다. 화면에서 특정 색을 덮어쓰기 전에 해당 컴포넌트의 변수를 확인하세요.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

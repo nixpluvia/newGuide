@@ -1,0 +1,149 @@
+/*===========================================================
+	@분류그룹 : 전체영역 > 폼 형태
+===========================================================*/
+/* #region 폼 형태 */
+.fg-group {
+    --form-group-label-width: 180px;
+    --form-group-row-height: 54px;
+    --form-group-label-bg: #FAFAFA;
+    --form-group-body-padding: 12px 20px;
+    --form-group-message-gap: 10px;
+}
+.fg-group {display: grid; border-top: 2px solid #333; grid-template-columns: repeat(2, 1fr);}
+.fg-group .fg-item {display: grid; min-height: var(--form-group-row-height); border-bottom: 1px solid #eeeeee; font-size: 16px; grid-template-columns: var(--form-group-label-width) 1fr; grid-column: span 2;}
+.fg-group .fg-item .fg-hd {display: flex; padding: 12px 8px; background-color: var(--form-group-label-bg); justify-content: center; align-items: center;}
+.fg-group .fg-item .fg-hd .tit {display: block; overflow: hidden; font-weight: 600; font-size: 18px; color: var(--color-gray-80); letter-spacing: -0.03em; text-align: center;}
+.fg-group .fg-item .fg-hd .star {color: var(--color-lv3-50);}
+.fg-group .fg-item .fg-bd {display: block; margin: auto 0; padding: var(--form-group-body-padding); font-size: 16px; color: var(--color-gray-70);}
+.fg-group .fg-item .fg-bd .ref {margin-top: var(--form-group-message-gap);}
+.fg-group .fg-item .fg-bd .err {margin-top: var(--form-group-message-gap);}
+.fg-group .fg-item .fg-bd .ck-list {display: flex; gap: 16px 30px; flex-wrap: wrap;}
+/*-----------------------@variation------------------------*/
+/* size */
+.fg-group .fg-item .fg-bd > .g-row {width: 50%;}
+.fg-group .fg-item[data-s~="half"] {grid-column: auto;}
+.fg-group .fg-item[data-s~="half"] .fg-bd > .g-row {width: auto;}
+.fg-group .fg-item .fg-bd[data-s~="half"] > .g-row {width: calc((100% - 180px) / 2 - 12px);}
+.fg-group .fg-item .fg-bd[data-s~="fill"] > .g-row {width: auto;}
+
+/* sub */
+.fg-group .fg-item .fg-bd.sub {display: grid; padding: 0; grid-template-columns: repeat(2, 1fr);}
+.fg-group .fg-item .fg-item {border-bottom: 0; grid-template-columns: 76px 1fr;}
+.fg-group .fg-item .fg-item.empty {border-bottom: 1px solid #eeeeee;}
+.fg-group .fg-item .fg-item .fg-hd {padding: 0; border-right: 1px solid #eeeeee; background-color: transparent;}
+.fg-group .fg-item .fg-item .fg-hd .tit {font-size: 16px; color: var(--color-gray-70);}
+.fg-group .fg-item .fg-item .fg-bd > .g-row {width: auto;}
+.fg-group .fg-item .fg-item[data-s~="half"] + .fg-item[data-s~="half"] {border-left: 1px solid #eeeeee;}
+
+/* empty */
+.fg-group .fg-item.empty {display: block; min-height: 0; padding: 12px 20px;}
+
+/*-----------------------@media----------------------------*/
+@media screen and (max-width: 1024px) {
+    .fg-group .fg-item {font-size: inherit; grid-template-columns: 160px 1fr;}
+    .fg-group .fg-item .fg-hd .tit {font-size: 16px;}
+	.fg-group .fg-item .fg-bd {padding: 12px 12px;}
+	.fg-group .fg-item .fg-bd > .g-row,
+	.fg-group .fg-item .fg-bd[data-s~="half"] > .g-row {width: 60%;}
+
+	/* sub */
+	.fg-group .fg-item .fg-item.empty {border-bottom: 0;}
+	.fg-group .fg-item .fg-item + .fg-item {border-top: 1px solid #eeeeee;}
+	.fg-group .fg-item .fg-item[data-s~="half"] {grid-column: span 2;}
+	.fg-group .fg-item .fg-item[data-s~="half"] + .fg-item[data-s~="half"] {border-left: 0;}
+}
+@media screen and (max-width: 768px) {
+	.fg-group .fg-item {display: block; min-height: 0;}
+	.fg-group .fg-item .fg-hd {padding: 12px; justify-content: flex-start;}
+	.fg-group .fg-item .fg-hd .tit br {display: none;}
+	.fg-group .fg-item .fg-bd {padding: 12px;}
+	.fg-group .fg-item .fg-bd .ck-list {gap: 10px 20px;}
+
+	/* size */
+	.fg-group .fg-item .fg-bd > .g-row,
+	.fg-group .fg-item .fg-bd[data-s~="half"] > .g-row {width: auto;}
+
+	/* sub */
+	.fg-group .fg-item .fg-item {display: grid;}
+	.fg-group .fg-item .fg-item .fg-hd {justify-content: center;}
+	.fg-group .fg-item .fg-item.empty {display: block;}
+}
+/* #endregion 폼 형태 */
+
+/*===========================================================
+	@분류그룹 : 전체영역 > 글로벌 버튼 영역
+===========================================================*/
+/* #region 글로벌 버튼 영역 */
+.btn-g-wrap {
+    --button-group-gap: 8px;
+    --button-group-margin: 40px;
+}
+.btn-g-wrap {display: flex; margin-top: var(--button-group-margin); gap: var(--button-group-gap); justify-content: flex-end;}
+.btn-g-wrap.center {justify-content: center;}
+/* #endregion 글로벌 버튼 영역 */
+
+/*===========================================================
+	@분류그룹 : 전체영역 > 첨부파일
+===========================================================*/
+/* #region 첨부파일 */
+.attach-file-group {
+    --attachment-padding: 30px;
+    --attachment-surface: #FAFAFA;
+    --attachment-item-padding: 16px 12px;
+    --attachment-accent: var(--color-lv1-60);
+    --attachment-button-bg: #4E5968;
+}
+.attach-file-group {display: block;}
+.attach-file-group .upload-box {display: block; position: relative; border-top: 2px solid #333;}
+.attach-file-group .upload-box input[type="file"] {overflow: hidden !important; position: absolute !important; width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important; border: 0 !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important;}
+.attach-file-group .upload-box label {display: block; position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; cursor: pointer;}
+.attach-file-group .upload-box .upload-guide {display: block; padding: var(--attachment-padding); background-color: var(--attachment-surface); text-align: center;}
+.attach-file-group .upload-box .upload-guide > .tit {display: block; position: relative; margin-bottom: 10px; padding-top: 50px; font-weight: 400; font-size: 16px; line-height: 1.2; color: var(--color-gray-70); letter-spacing: -0.02em;}
+.attach-file-group .upload-box .upload-guide > .tit::before {content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 40px; background: url(@@root/images/site/kor/common/layout.svg#i-upload-gray) no-repeat center / contain;}
+.attach-file-group .upload-box .upload-guide > .tip {display: block; margin-bottom: 0; line-height: 1.4; font-weight: 400; font-size: 14px; color: var(--attachment-accent); letter-spacing: -0.02em;}
+.attach-file-group .upload-box .upload-guide > .upload {display: inline-flex; height: 40px; margin: 16px auto 0; padding: 0 15px; border: 1px solid var(--attachment-button-bg); border-radius: 10px; background-color: var(--attachment-button-bg); line-height: 1; font-weight: 600; font-size: 16px; color: var(--color-white); text-align: center; cursor: pointer; align-items: center; justify-content: center;}
+.attach-file-group .file-list {border-bottom: 1px solid var(--color-gray-30); grid-template-columns: repeat(2, 1fr);}
+.attach-file-group .file-list .file-item {display: grid; padding: var(--attachment-item-padding); grid-template-columns: 1fr auto; gap: 10px; align-items: center;}
+.attach-file-group .file-list .file-item .icon-file {overflow: hidden; font-weight: 400; font-size: 16px;}
+.attach-file-group .file-list .file-item .icon-file > em {display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;}
+.attach-file-group .file-list .file-item .icon-file .size {white-space: nowrap;}
+.attach-file-group .file-list .file-item .btn {display: block; min-width: 58px;}
+
+/*-----------------------@interaction----------------------*/
+.attach-file-group .upload-box label {transition: background-color 0.3s;}
+.attach-file-group .upload-box label:hover + .upload-guide,
+.attach-file-group.over .upload-box .upload-guide {background-color: var(--color-lv1-5);}
+
+.attach-file-group .upload-box .upload-guide > .tit::before {transition: background 0.3s;}
+.attach-file-group .upload-box input:focus ~ .upload-guide > .tit::before,
+.attach-file-group .upload-box label:hover + .upload-guide > .tit::before,
+.attach-file-group.over .upload-box .upload-guide > .tit::before {background-image: url(@@root/images/site/kor/common/layout.svg#i-upload-primary); animation: ani-upload .6s;}
+
+.attach-file-group .file-list {display: none;}
+.attach-file-group .file-list.active {display: block;}
+
+@keyframes ani-upload {
+	0%,
+	100% {transform: translateX(0);}
+	10%,
+	30%,
+	50%,
+	70% {transform: translateX(-3px);}
+	20%,
+	40%,
+	60% {transform: translateX(3px);}
+	80% {transform: translateX(1px);}
+	90% {transform: translateX(-1px);}
+}
+
+/* accessibility */
+.attach-file-group .upload-box input:focus + label,
+.attach-file-group .upload-box input + label:focus {outline: 2px dashed var(--color-lv1-50); outline-offset: -4px;}
+
+/*-----------------------@media----------------------------*/
+@media screen and (max-width: 768px) {
+	.attach-file-group .upload-box .upload-guide {padding: 20px;}
+	.attach-file-group .file-list .file-item {padding: 12px 8px;}
+	.attach-file-group .file-list .file-item .btn {height: 24px; font-size: 14px;}
+}
+/* #endregion 첨부파일 */

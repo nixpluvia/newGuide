@@ -1,0 +1,8 @@
+
+@charset "UTF-8";
+
+#wrap {overflow: hidden; position: relative; min-height: 100%; background: #fff;}
+.inner {width:100%; max-width: 1440px; margin:0 auto;}
+
+.swiper-pagination-lock,
+.swiper-button-lock {display: none !important;}

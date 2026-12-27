@@ -1,0 +1,52 @@
+<!--
+  @title : 알림창
+  @name : Alert
+  @group : 오버레이
+  @icon : message-square
+  @order : 170
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>확인이 필요한 메시지를 대화 상자로 표시합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>확인 메시지</h2>
+  <p>확인을 누르면 원래 버튼으로 초점이 돌아옵니다.</p>
+  <div data-preview>
+    <button type="button" class="btn" data-level="1" id="showAlert">알림창 열기</button>
+    <dialog id="alertBox" aria-labelledby="alertText">
+      <div class="custom-alert" data-type="alert">
+        <div class="in">
+          <p class="con" id="alertText">신청이 완료되었습니다.</p>
+          <form method="dialog" class="btns">
+            <button class="btn" data-level="1" autofocus>확인</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
+  </div>
+  <script data-preview-js>
+    document.querySelector('#showAlert').onclick = () => {
+      document.querySelector('#alertBox').showModal();
+    };
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>dialog</dt>
+      <dd>브라우저의 showModal()이 배경 조작을 막습니다. 확인 버튼 또는 Escape로 닫습니다.</dd>
+    </div>
+    <div>
+      <dt>data-type</dt>
+      <dd>alert, confirm, warning 중 목적에 맞는 아이콘 종류를 고릅니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

@@ -1,0 +1,501 @@
+/*===========================================================
+	@분류그룹 : sizing > width
+===========================================================*/
+/* #region width */
+.w-auto {width: auto;}
+.w-0  {width: 0;}
+/* rem level */
+.w-02 {width: 0.2rem;}
+.w-04 {width: 0.4rem;}
+.w-08 {width: 0.8rem;}
+.w-12 {width: 1.2rem;}
+.w-16 {width: 1.6rem;}
+.w-20 {width: 2rem;}
+.w-24 {width: 2.4rem;}
+.w-28 {width: 2.8rem;}
+.w-32 {width: 3.2rem;}
+.w-36 {width: 3.6rem;}
+.w-40 {width: 4rem;}
+.w-44 {width: 4.4rem;}
+.w-48 {width: 4.8rem;}
+.w-52 {width: 5.2rem;}
+.w-56 {width: 5.6rem;}
+.w-60 {width: 6rem;}
+.w-64 {width: 6.4rem;}
+.w-68 {width: 6.8rem;}
+.w-72 {width: 7.2rem;}
+.w-76 {width: 7.6rem;}
+.w-80 {width: 8rem;}
+.w-84 {width: 8.4rem;}
+.w-88 {width: 8.8rem;}
+.w-92 {width: 9.2rem;}
+.w-96 {width: 9.6rem;}
+.w-100 {width: 10rem;}
+/* percent */
+.w-5p {width: 5%;}
+.w-10p {width: 10%;}
+.w-15p {width: 15%;}
+.w-20p {width: 20%;}
+.w-25p {width: 25%;}
+.w-30p {width: 30%;}
+.w-35p {width: 35%;}
+.w-40p {width: 40%;}
+.w-45p {width: 45%;}
+.w-50p {width: 50%;}
+.w-55p {width: 55%;}
+.w-60p {width: 60%;}
+.w-65p {width: 65%;}
+.w-70p {width: 70%;}
+.w-75p {width: 75%;}
+.w-80p {width: 80%;}
+.w-85p {width: 85%;}
+.w-90p {width: 90%;}
+.w-95p {width: 95%;}
+.w-100p {width: 100%;}
+.w-screen {width: 100vw;}
+
+/* #endregion width */
+
+/*===========================================================
+	@분류그룹 : sizing > height
+===========================================================*/
+/* #region height */
+.h-auto {height: auto;}
+.h-0 {height: 0;}
+/* rem level */
+.h-02 {height: 0.2rem;}
+.h-04 {height: 0.4rem;}
+.h-08 {height: 0.8rem;}
+.h-12 {height: 1.2rem;}
+.h-16 {height: 1.6rem;}
+.h-20 {height: 2rem;}
+.h-24 {height: 2.4rem;}
+.h-28 {height: 2.8rem;}
+.h-32 {height: 3.2rem;}
+.h-36 {height: 3.6rem;}
+.h-40 {height: 4rem;}
+.h-44 {height: 4.4rem;}
+.h-48 {height: 4.8rem;}
+.h-52 {height: 5.2rem;}
+.h-56 {height: 5.6rem;}
+.h-60 {height: 6rem;}
+.h-64 {height: 6.4rem;}
+.h-68 {height: 6.8rem;}
+.h-72 {height: 7.2rem;}
+.h-76 {height: 7.6rem;}
+.h-80 {height: 8rem;}
+.h-84 {height: 8.4rem;}
+.h-88 {height: 8.8rem;}
+.h-92 {height: 9.2rem;}
+.h-96 {height: 9.6rem;}
+.h-100 {height: 10rem;}
+/* percent */
+.h-5p {height: 5%;}
+.h-10p {height: 10%;}
+.h-15p {height: 15%;}
+.h-20p {height: 20%;}
+.h-25p {height: 25%;}
+.h-30p {height: 30%;}
+.h-35p {height: 35%;}
+.h-40p {height: 40%;}
+.h-45p {height: 45%;}
+.h-50p {height: 50%;}
+.h-55p {height: 55%;}
+.h-60p {height: 60%;}
+.h-65p {height: 65%;}
+.h-70p {height: 70%;}
+.h-75p {height: 75%;}
+.h-80p {height: 80%;}
+.h-85p {height: 85%;}
+.h-90p {height: 90%;}
+.h-95p {height: 95%;}
+.h-100p {height: 100%;}
+.h-screen {height: 100vh;}
+
+/* #endregion height */
+
+/*===========================================================
+	@분류그룹 : sizing > Margin
+===========================================================*/
+/* #region Margin */
+.m-auto {margin: auto !important;}
+.m-0 {margin: 0;}
+.m-02 {margin: 0.2rem;}
+.m-04 {margin: 0.4rem;}
+.m-08 {margin: 0.8rem;}
+.m-12 {margin: 1.2rem;}
+.m-16 {margin: 1.6rem;}
+.m-20 {margin: 2rem;}
+.m-24 {margin: 2.4rem;}
+.m-28 {margin: 2.8rem;}
+.m-32 {margin: 3.2rem;}
+.m-36 {margin: 3.6rem;}
+.m-40 {margin: 4rem;}
+.m-44 {margin: 4.4rem;}
+.m-48 {margin: 4.8rem;}
+.m-52 {margin: 5.2rem;}
+.m-56 {margin: 5.6rem;}
+.m-60 {margin: 6rem;}
+.m-64 {margin: 6.4rem;}
+.m-68 {margin: 6.8rem;}
+.m-72 {margin: 7.2rem;}
+.m-76 {margin: 7.6rem;}
+.m-80 {margin: 8rem;}
+.m-84 {margin: 8.4rem;}
+.m-88 {margin: 8.8rem;}
+.m-92 {margin: 9.2rem;}
+.m-96 {margin: 9.6rem;}
+.m-100 {margin: 10rem;}
+/* top */
+.m-t-auto {margin-top: auto;}
+.m-t-0  {margin-top: 0;}
+.m-t-02 {margin-top: 0.2rem;}
+.m-t-04 {margin-top: 0.4rem;}
+.m-t-08 {margin-top: 0.8rem;}
+.m-t-12 {margin-top: 1.2rem;}
+.m-t-16 {margin-top: 1.6rem;}
+.m-t-20 {margin-top: 2rem;}
+.m-t-24 {margin-top: 2.4rem;}
+.m-t-28 {margin-top: 2.8rem;}
+.m-t-32 {margin-top: 3.2rem;}
+.m-t-36 {margin-top: 3.6rem;}
+.m-t-40 {margin-top: 4rem;}
+.m-t-44 {margin-top: 4.4rem;}
+.m-t-48 {margin-top: 4.8rem;}
+.m-t-52 {margin-top: 5.2rem;}
+.m-t-56 {margin-top: 5.6rem;}
+.m-t-60 {margin-top: 6rem;}
+.m-t-64 {margin-top: 6.4rem;}
+.m-t-68 {margin-top: 6.8rem;}
+.m-t-72 {margin-top: 7.2rem;}
+.m-t-76 {margin-top: 7.6rem;}
+.m-t-80 {margin-top: 8rem;}
+.m-t-84 {margin-top: 8.4rem;}
+.m-t-88 {margin-top: 8.8rem;}
+.m-t-92 {margin-top: 9.2rem;}
+.m-t-96 {margin-top: 9.6rem;}
+.m-t-100 {margin-top: 10rem;}
+/* left */
+.m-l-auto {margin-left: auto;}
+.m-l-0  {margin-left: 0;}
+.m-l-02 {margin-left: 0.2rem;}
+.m-l-04 {margin-left: 0.4rem;}
+.m-l-08 {margin-left: 0.8rem;}
+.m-l-12 {margin-left: 1.2rem;}
+.m-l-16 {margin-left: 1.6rem;}
+.m-l-20 {margin-left: 2rem;}
+.m-l-24 {margin-left: 2.4rem;}
+.m-l-28 {margin-left: 2.8rem;}
+.m-l-32 {margin-left: 3.2rem;}
+.m-l-36 {margin-left: 3.6rem;}
+.m-l-40 {margin-left: 4rem;}
+.m-l-44 {margin-left: 4.4rem;}
+.m-l-48 {margin-left: 4.8rem;}
+.m-l-52 {margin-left: 5.2rem;}
+.m-l-56 {margin-left: 5.6rem;}
+.m-l-60 {margin-left: 6rem;}
+.m-l-64 {margin-left: 6.4rem;}
+.m-l-68 {margin-left: 6.8rem;}
+.m-l-72 {margin-left: 7.2rem;}
+.m-l-76 {margin-left: 7.6rem;}
+.m-l-80 {margin-left: 8rem;}
+.m-l-84 {margin-left: 8.4rem;}
+.m-l-88 {margin-left: 8.8rem;}
+.m-l-92 {margin-left: 9.2rem;}
+.m-l-96 {margin-left: 9.6rem;}
+.m-l-100 {margin-left: 10rem;}
+/* right */
+.m-r-auto {margin-right: auto;}
+.m-r-0  {margin-right: 0;}
+.m-r-02 {margin-right: 0.2rem;}
+.m-r-04 {margin-right: 0.4rem;}
+.m-r-08 {margin-right: 0.8rem;}
+.m-r-12 {margin-right: 1.2rem;}
+.m-r-16 {margin-right: 1.6rem;}
+.m-r-20 {margin-right: 2rem;}
+.m-r-24 {margin-right: 2.4rem;}
+.m-r-28 {margin-right: 2.8rem;}
+.m-r-32 {margin-right: 3.2rem;}
+.m-r-36 {margin-right: 3.6rem;}
+.m-r-40 {margin-right: 4rem;}
+.m-r-44 {margin-right: 4.4rem;}
+.m-r-48 {margin-right: 4.8rem;}
+.m-r-52 {margin-right: 5.2rem;}
+.m-r-56 {margin-right: 5.6rem;}
+.m-r-60 {margin-right: 6rem;}
+.m-r-64 {margin-right: 6.4rem;}
+.m-r-68 {margin-right: 6.8rem;}
+.m-r-72 {margin-right: 7.2rem;}
+.m-r-76 {margin-right: 7.6rem;}
+.m-r-80 {margin-right: 8rem;}
+.m-r-84 {margin-right: 8.4rem;}
+.m-r-88 {margin-right: 8.8rem;}
+.m-r-92 {margin-right: 9.2rem;}
+.m-r-96 {margin-right: 9.6rem;}
+.m-r-100 {margin-right: 10rem;}
+/* bottom */
+.m-b-auto {margin-bottom: auto;}
+.m-b-0  {margin-bottom: 0;}
+.m-b-02 {margin-bottom: 0.2rem;}
+.m-b-04 {margin-bottom: 0.4rem;}
+.m-b-08 {margin-bottom: 0.8rem;}
+.m-b-12 {margin-bottom: 1.2rem;}
+.m-b-16 {margin-bottom: 1.6rem;}
+.m-b-20 {margin-bottom: 2rem;}
+.m-b-24 {margin-bottom: 2.4rem;}
+.m-b-28 {margin-bottom: 2.8rem;}
+.m-b-32 {margin-bottom: 3.2rem;}
+.m-b-36 {margin-bottom: 3.6rem;}
+.m-b-40 {margin-bottom: 4rem;}
+.m-b-44 {margin-bottom: 4.4rem;}
+.m-b-48 {margin-bottom: 4.8rem;}
+.m-b-52 {margin-bottom: 5.2rem;}
+.m-b-56 {margin-bottom: 5.6rem;}
+.m-b-60 {margin-bottom: 6rem;}
+.m-b-64 {margin-bottom: 6.4rem;}
+.m-b-68 {margin-bottom: 6.8rem;}
+.m-b-72 {margin-bottom: 7.2rem;}
+.m-b-76 {margin-bottom: 7.6rem;}
+.m-b-80 {margin-bottom: 8rem;}
+.m-b-84 {margin-bottom: 8.4rem;}
+.m-b-88 {margin-bottom: 8.8rem;}
+.m-b-92 {margin-bottom: 9.2rem;}
+.m-b-96 {margin-bottom: 9.6rem;}
+.m-b-100 {margin-bottom: 10rem;}
+
+/* #endregion Margin */
+
+/*===========================================================
+	@분류그룹 : sizing > Padding
+===========================================================*/
+/* #region Padding */
+.p-0 {padding: 0;}
+.p-02 {padding: 0.2rem;}
+.p-04 {padding: 0.4rem;}
+.p-08 {padding: 0.8rem;}
+.p-12 {padding: 1.2rem;}
+.p-16 {padding: 1.6rem;}
+.p-20 {padding: 2rem;}
+.p-24 {padding: 2.4rem;}
+.p-28 {padding: 2.8rem;}
+.p-32 {padding: 3.2rem;}
+.p-36 {padding: 3.6rem;}
+.p-40 {padding: 4rem;}
+.p-44 {padding: 4.4rem;}
+.p-48 {padding: 4.8rem;}
+.p-52 {padding: 5.2rem;}
+.p-56 {padding: 5.6rem;}
+.p-60 {padding: 6rem;}
+.p-64 {padding: 6.4rem;}
+.p-68 {padding: 6.8rem;}
+.p-72 {padding: 7.2rem;}
+.p-76 {padding: 7.6rem;}
+.p-80 {padding: 8rem;}
+.p-84 {padding: 8.4rem;}
+.p-88 {padding: 8.8rem;}
+.p-92 {padding: 9.2rem;}
+.p-96 {padding: 9.6rem;}
+.p-100 {padding: 10rem;}
+/* top */
+.p-t-0 {padding-top: 0;}
+.p-t-02 {padding-top: 0.2rem;}
+.p-t-04 {padding-top: 0.4rem;}
+.p-t-08 {padding-top: 0.8rem;}
+.p-t-12 {padding-top: 1.2rem;}
+.p-t-16 {padding-top: 1.6rem;}
+.p-t-20 {padding-top: 2rem;}
+.p-t-24 {padding-top: 2.4rem;}
+.p-t-28 {padding-top: 2.8rem;}
+.p-t-32 {padding-top: 3.2rem;}
+.p-t-36 {padding-top: 3.6rem;}
+.p-t-40 {padding-top: 4rem;}
+.p-t-44 {padding-top: 4.4rem;}
+.p-t-48 {padding-top: 4.8rem;}
+.p-t-52 {padding-top: 5.2rem;}
+.p-t-56 {padding-top: 5.6rem;}
+.p-t-60 {padding-top: 6rem;}
+.p-t-64 {padding-top: 6.4rem;}
+.p-t-68 {padding-top: 6.8rem;}
+.p-t-72 {padding-top: 7.2rem;}
+.p-t-76 {padding-top: 7.6rem;}
+.p-t-80 {padding-top: 8rem;}
+.p-t-84 {padding-top: 8.4rem;}
+.p-t-88 {padding-top: 8.8rem;}
+.p-t-92 {padding-top: 9.2rem;}
+.p-t-96 {padding-top: 9.6rem;}
+.p-t-100 {padding-top: 10rem;}
+/* left */
+.p-l-0 {padding-left: 0;}
+.p-l-02 {padding-left: 0.2rem;}
+.p-l-04 {padding-left: 0.4rem;}
+.p-l-08 {padding-left: 0.8rem;}
+.p-l-12 {padding-left: 1.2rem;}
+.p-l-16 {padding-left: 1.6rem;}
+.p-l-20 {padding-left: 2rem;}
+.p-l-24 {padding-left: 2.4rem;}
+.p-l-28 {padding-left: 2.8rem;}
+.p-l-32 {padding-left: 3.2rem;}
+.p-l-36 {padding-left: 3.6rem;}
+.p-l-40 {padding-left: 4rem;}
+.p-l-44 {padding-left: 4.4rem;}
+.p-l-48 {padding-left: 4.8rem;}
+.p-l-52 {padding-left: 5.2rem;}
+.p-l-56 {padding-left: 5.6rem;}
+.p-l-60 {padding-left: 6rem;}
+.p-l-64 {padding-left: 6.4rem;}
+.p-l-68 {padding-left: 6.8rem;}
+.p-l-72 {padding-left: 7.2rem;}
+.p-l-76 {padding-left: 7.6rem;}
+.p-l-80 {padding-left: 8rem;}
+.p-l-84 {padding-left: 8.4rem;}
+.p-l-88 {padding-left: 8.8rem;}
+.p-l-92 {padding-left: 9.2rem;}
+.p-l-96 {padding-left: 9.6rem;}
+.p-l-100 {padding-left: 10rem;}
+/* right */
+.p-r-0 {padding-right: 0;}
+.p-r-02 {padding-right: 0.2rem;}
+.p-r-04 {padding-right: 0.4rem;}
+.p-r-08 {padding-right: 0.8rem;}
+.p-r-12 {padding-right: 1.2rem;}
+.p-r-16 {padding-right: 1.6rem;}
+.p-r-20 {padding-right: 2rem;}
+.p-r-24 {padding-right: 2.4rem;}
+.p-r-28 {padding-right: 2.8rem;}
+.p-r-32 {padding-right: 3.2rem;}
+.p-r-36 {padding-right: 3.6rem;}
+.p-r-40 {padding-right: 4rem;}
+.p-r-44 {padding-right: 4.4rem;}
+.p-r-48 {padding-right: 4.8rem;}
+.p-r-52 {padding-right: 5.2rem;}
+.p-r-56 {padding-right: 5.6rem;}
+.p-r-60 {padding-right: 6rem;}
+.p-r-64 {padding-right: 6.4rem;}
+.p-r-68 {padding-right: 6.8rem;}
+.p-r-72 {padding-right: 7.2rem;}
+.p-r-76 {padding-right: 7.6rem;}
+.p-r-80 {padding-right: 8rem;}
+.p-r-84 {padding-right: 8.4rem;}
+.p-r-88 {padding-right: 8.8rem;}
+.p-r-92 {padding-right: 9.2rem;}
+.p-r-96 {padding-right: 9.6rem;}
+.p-r-100 {padding-right: 10rem;}
+/* bottom */
+.p-b-0 {padding-bottom: 0;}
+.p-b-02 {padding-bottom: 0.2rem;}
+.p-b-04 {padding-bottom: 0.4rem;}
+.p-b-08 {padding-bottom: 0.8rem;}
+.p-b-12 {padding-bottom: 1.2rem;}
+.p-b-16 {padding-bottom: 1.6rem;}
+.p-b-20 {padding-bottom: 2rem;}
+.p-b-24 {padding-bottom: 2.4rem;}
+.p-b-28 {padding-bottom: 2.8rem;}
+.p-b-32 {padding-bottom: 3.2rem;}
+.p-b-36 {padding-bottom: 3.6rem;}
+.p-b-40 {padding-bottom: 4rem;}
+.p-b-44 {padding-bottom: 4.4rem;}
+.p-b-48 {padding-bottom: 4.8rem;}
+.p-b-52 {padding-bottom: 5.2rem;}
+.p-b-56 {padding-bottom: 5.6rem;}
+.p-b-60 {padding-bottom: 6rem;}
+.p-b-64 {padding-bottom: 6.4rem;}
+.p-b-68 {padding-bottom: 6.8rem;}
+.p-b-72 {padding-bottom: 7.2rem;}
+.p-b-76 {padding-bottom: 7.6rem;}
+.p-b-80 {padding-bottom: 8rem;}
+.p-b-84 {padding-bottom: 8.4rem;}
+.p-b-88 {padding-bottom: 8.8rem;}
+.p-b-92 {padding-bottom: 9.2rem;}
+.p-b-96 {padding-bottom: 9.6rem;}
+.p-b-100 {padding-bottom: 10rem;}
+
+/* #endregion Padding */
+
+/*===========================================================
+	@분류그룹 : sizing > Gap
+===========================================================*/
+/* #region Gap */
+.gap-0 {gap: 0;}
+.gap-02 {gap: 0.2rem;}
+.gap-04 {gap: 0.4rem;}
+.gap-08 {gap: 0.8rem;}
+.gap-12 {gap: 1.2rem;}
+.gap-16 {gap: 1.6rem;}
+.gap-20 {gap: 2rem;}
+.gap-24 {gap: 2.4rem;}
+.gap-28 {gap: 2.8rem;}
+.gap-32 {gap: 3.2rem;}
+.gap-36 {gap: 3.6rem;}
+.gap-40 {gap: 4rem;}
+.gap-44 {gap: 4.4rem;}
+.gap-48 {gap: 4.8rem;}
+.gap-52 {gap: 5.2rem;}
+.gap-56 {gap: 5.6rem;}
+.gap-60 {gap: 6rem;}
+.gap-64 {gap: 6.4rem;}
+.gap-68 {gap: 6.8rem;}
+.gap-72 {gap: 7.2rem;}
+.gap-76 {gap: 7.6rem;}
+.gap-80 {gap: 8rem;}
+.gap-84 {gap: 8.4rem;}
+.gap-88 {gap: 8.8rem;}
+.gap-92 {gap: 9.2rem;}
+.gap-96 {gap: 9.6rem;}
+.gap-100 {gap: 10rem;}
+/* x축 */
+.gap-x-02 {gap: 0 0.2rem;}
+.gap-x-04 {gap: 0 0.4rem;}
+.gap-x-08 {gap: 0 0.8rem;}
+.gap-x-12 {gap: 0 1.2rem;}
+.gap-x-16 {gap: 0 1.6rem;}
+.gap-x-20 {gap: 0 2rem;}
+.gap-x-24 {gap: 0 2.4rem;}
+.gap-x-28 {gap: 0 2.8rem;}
+.gap-x-32 {gap: 0 3.2rem;}
+.gap-x-36 {gap: 0 3.6rem;}
+.gap-x-40 {gap: 0 4rem;}
+.gap-x-44 {gap: 0 4.4rem;}
+.gap-x-48 {gap: 0 4.8rem;}
+.gap-x-52 {gap: 0 5.2rem;}
+.gap-x-56 {gap: 0 5.6rem;}
+.gap-x-60 {gap: 0 6rem;}
+.gap-x-64 {gap: 0 6.4rem;}
+.gap-x-68 {gap: 0 6.8rem;}
+.gap-x-72 {gap: 0 7.2rem;}
+.gap-x-76 {gap: 0 7.6rem;}
+.gap-x-80 {gap: 0 8rem;}
+.gap-x-84 {gap: 0 8.4rem;}
+.gap-x-88 {gap: 0 8.8rem;}
+.gap-x-92 {gap: 0 9.2rem;}
+.gap-x-96 {gap: 0 9.6rem;}
+.gap-x-100 {gap: 0 10rem;}
+/* y축 */
+.gap-y-02 {gap: 0.2rem 0;}
+.gap-y-04 {gap: 0.4rem 0;}
+.gap-y-08 {gap: 0.8rem 0;}
+.gap-y-12 {gap: 1.2rem 0;}
+.gap-y-16 {gap: 1.6rem 0;}
+.gap-y-20 {gap: 2rem 0;}
+.gap-y-24 {gap: 2.4rem 0;}
+.gap-y-28 {gap: 2.8rem 0;}
+.gap-y-32 {gap: 3.2rem 0;}
+.gap-y-36 {gap: 3.6rem 0;}
+.gap-y-40 {gap: 4rem 0;}
+.gap-y-44 {gap: 4.4rem 0;}
+.gap-y-48 {gap: 4.8rem 0;}
+.gap-y-52 {gap: 5.2rem 0;}
+.gap-y-56 {gap: 5.6rem 0;}
+.gap-y-60 {gap: 6rem 0;}
+.gap-y-64 {gap: 6.4rem 0;}
+.gap-y-68 {gap: 6.8rem 0;}
+.gap-y-72 {gap: 7.2rem 0;}
+.gap-y-76 {gap: 7.6rem 0;}
+.gap-y-80 {gap: 8rem 0;}
+.gap-y-84 {gap: 8.4rem 0;}
+.gap-y-88 {gap: 8.8rem 0;}
+.gap-y-92 {gap: 9.2rem 0;}
+.gap-y-96 {gap: 9.6rem 0;}
+.gap-y-100 {gap: 10rem 0;}
+
+
+/* #endregion Gap */

@@ -1,0 +1,79 @@
+/*===========================================================
+	@분류그룹 : Navigation > Pagination
+===========================================================*/
+/* #region Pagination */
+.pagination {
+    --pagination-gap: 8px;
+    --pagination-size: 40px;
+    --pagination-radius: 6px;
+    --pagination-icon-size: 20px;
+    --pagination-hover: var(--color-lv2-5);
+    --pagination-active: var(--color-lv2-50);
+}
+.pagination {display: inline-flex; gap: var(--pagination-gap);}
+.pagination .btn-navi {display: flex; height: var(--pagination-size); padding: 0 8px; border-radius: var(--pagination-radius); font-size: 17px; align-items: center;}
+.pagination .btn-navi.prev::before {content:""; display: block; width: var(--pagination-icon-size); height: var(--pagination-icon-size); background: url(@@root/images/site/kor/common/i_arr_left.svg) no-repeat center / var(--pagination-icon-size);}
+.pagination .btn-navi.next::after {content:""; display: block; width: var(--pagination-icon-size); height: var(--pagination-icon-size); background: url(@@root/images/site/kor/common/i_arr_right.svg) no-repeat center / var(--pagination-icon-size);}
+.pagination .page-links {display: flex; gap: var(--pagination-gap);}
+.pagination .page-links > .skip {display: flex; width: var(--pagination-size); height: var(--pagination-size); background: url(@@root/images/site/kor/common/i_dots_gray_70.svg) no-repeat center / 20px;}
+.pagination .page-links > a {display: flex; min-width: var(--pagination-size); height: var(--pagination-size); border-radius: var(--pagination-radius); color: var(--color-gray-70); align-items: center; justify-content: center;}
+
+/*-----------------------@interaction----------------------*/
+.pagination .btn-navi {transition: background 0.3s, color 0.3s;}
+.pagination .btn-navi:is(:hover, :focus-visible) {background-color: var(--pagination-hover);}
+
+.pagination .page-links > a {transition: background 0.3s, color 0.3s;}
+.pagination .page-links > a:is(:hover, :focus-visible) {background-color: var(--pagination-hover);}
+.pagination .page-links > a.active {background-color: var(--pagination-active); color: var(--color-white);}
+
+/* accessibility */
+.pagination .btn-navi:focus-visible,
+.pagination .page-links > a:focus-visible {outline: 2px solid rgba(36, 107, 235, 0.8); outline-offset: -0.4em;}
+.pagination .page-links > a.active:focus-visible {outline-color: var(--color-white);}
+
+/*-----------------------@media----------------------------*/
+@media screen and (max-width: 800px) {
+	.pagination .btn-navi {height: 32px;}
+	.pagination .page-links {gap: 4px;}
+	.pagination .page-links > .skip {width: 32px; height: 32px;}
+	.pagination .page-links > a {min-width: 32px; height: 32px;}
+}
+@media screen and (max-width: 600px) {
+	.pagination {position: relative; padding-top: 60px;}
+	.pagination .btn-navi {position: absolute; top: 0; height: 40px; font-size: 15px;}
+	.pagination .btn-navi.prev {left: 50%; transform: translateX(calc(-100% - 4px));}
+	.pagination .btn-navi.next {right: 50%; transform: translateX(calc(100% + 4px));}
+}
+@media screen and (max-width: 425px) {
+	.pagination {position: relative; padding-top: 52px;}
+	.pagination .btn-navi {height: 32px;}
+	.pagination .page-links {gap: 2px;}
+	.pagination .page-links > .skip {width: 28px; height: 28px;}
+	.pagination .page-links > a {min-width: 28px; height: 28px; font-size: 15px;}
+}
+/* #endregion Pagination */
+
+/*===========================================================
+	@분류그룹 : Navigation > Pagination > Pagination jump
+===========================================================*/
+/* #region Pagination jump */
+.pagination-jump {
+    --jump-size: 40px;
+    --jump-border: var(--color-gray-40);
+}
+.pagination-jump {display: block;}
+.pagination-jump > .wrap {display: flex; justify-content: center;}
+.pagination-jump > .wrap .form-jump {display: flex; align-items: center;}
+.pagination-jump > .wrap .form-jump input {display: block; width: var(--jump-size); height: var(--jump-size); padding: 0; border: 1px solid var(--jump-border); border-radius: 6px; font-weight: 400; font-size: 16px; color: var(--color-gray-90); text-align: center;}
+.pagination-jump > .wrap .form-jump input::placeholder {color: var(--color-gray-60);}
+.pagination-jump > .wrap .form-jump > .txt {display: block; margin-left: 4px; font-weight: 500; font-size: 16px; color: var(--color-gray-70);}
+.pagination-jump > .wrap .form-jump > .txt {display: block;}
+.pagination-jump > .wrap .btn-jump {display: block; height: 40px; margin-left: 16px; padding: 0 12px; border: 1px solid var(--color-lv1-60); border-radius: 4px; background-color: var(--color-lv1-5); font-weight: 600; font-size: 16px; color: var(--color-lv1-60);}
+
+/*-----------------------@interaction----------------------*/
+.pagination-jump > .wrap .btn-jump {transition: background 0.3s, color 0.3s;}
+.pagination-jump > .wrap .btn-jump:is(:hover, :focus-visible) {background-color: var(--color-lv1-60); color: #fff;}
+
+/* accessibility */
+.pagination-jump > .wrap .btn-jump:focus-visible {outline: 2px dashed #fff; outline-offset: -0.4em;}
+/* #endregion Pagination jump */

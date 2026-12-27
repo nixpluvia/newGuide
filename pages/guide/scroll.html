@@ -1,0 +1,39 @@
+<!--
+  @title : 스크롤 이동
+  @name : Scroll
+  @group : 유틸리티
+  @icon : arrow-down-to-line
+  @order : 240
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>페이지 안의 특정 위치로 부드럽게 이동합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>지정 위치로 이동</h2>
+  <p>버튼을 누르면 도착 지점이 화면 위쪽으로 이동합니다.</p>
+  <div data-preview>
+    <button type="button" class="btn" id="moveDown" data-level="1">도착 지점으로 이동</button>
+    <p id="destination" class="txt-md">도착 지점</p>
+  </div>
+  <script data-preview-js>
+    document.querySelector('#moveDown').onclick = () => {
+      cui.scroll.move('#destination', 450, -72);
+    };
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>move(대상, 시간, 보정값)</dt>
+      <dd>대상은 선택자 또는 세로 좌표입니다. 시간은 밀리초이며 고정 헤더 높이는 음수로 보정합니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

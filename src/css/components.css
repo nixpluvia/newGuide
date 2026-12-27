@@ -1,0 +1,43 @@
+@charset "UTF-8";
+
+/*===========================================================
+	@분류그룹 : 전체영역
+===========================================================*/
+/* #region 전체영역 */
+/* 속성순서 : 레이아웃, 박스 모델, 배경, 폰트/정렬, 기타 */
+/* 최종변경일 : 2024.09.30 */
+[data-section] {
+    --section-gap: 20px;
+}
+[data-section] + [data-section] {margin-top: var(--section-gap);}
+[data-section] + [data-section="1"] {margin-top: 100px;}
+[data-section] + [data-section="2"] {margin-top: 60px;}
+[data-section] + [data-section="3"] {margin-top: 40px;}
+[data-section] + [data-section="4"] {margin-top: 30px;}
+[data-section] + [data-section="5"] {margin-top: 20px;}
+[data-section] + [data-section="6"] {margin-top: 12px;}
+
+/*-----------------------@media----------------------------*/
+@media screen and (max-width: 768px) {
+	[data-section] + [data-section] {margin-top: 16px;}
+	[data-section] + [data-section="1"] {margin-top: 60px;}
+	[data-section] + [data-section="2"] {margin-top: 40px;}
+	[data-section] + [data-section="3"] {margin-top: 30px;}
+	[data-section] + [data-section="4"] {margin-top: 20px;}
+	[data-section] + [data-section="5"] {margin-top: 16px;}
+	[data-section] + [data-section="6"] {margin-top: 8px;}
+}
+
+
+/* #endregion 전체영역 */
+
+@import "./_include/components/typography.css"; /* 제목과 본문 */
+@import "./_include/components/lists.css"; /* 목록과 파일 아이콘 */
+@import "./_include/components/buttons.css"; /* 버튼과 배지 */
+@import "./_include/components/tables.css"; /* 테이블 */
+@import "./_include/components/controls.css"; /* 입력, 체크박스, 스위치 */
+@import "./_include/components/overlay.css"; /* 모달, 로딩, 토스트, 플로팅 */
+@import "./_include/components/pagination.css"; /* 페이지 이동 */
+@import "./_include/components/disclosure.css"; /* 탭과 아코디언 */
+@import "./_include/components/forms.css"; /* 폼 배치와 첨부파일 */
+@import "./_include/components/alert.css"; /* 알림창 */

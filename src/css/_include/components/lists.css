@@ -1,0 +1,128 @@
+/*===========================================================
+	@분류그룹 : DOCS > Bullet
+===========================================================*/
+/* #region Bullet */
+[data-bullet] {
+    --bullet-gap: 4px;
+    --bullet-accent: var(--color-lv1-60);
+}
+[data-bullet]:not(ul, ol) {display: flex;}
+[data-bullet]:not(ul, ol)::before {content: ""; display: block; position:relative; min-width: 0.9em; margin-right: var(--bullet-gap); font-weight: inherit; font-size: inherit; white-space: nowrap; flex-shrink: 0;}
+
+/*-----------------------@variation------------------------*/
+[data-bullet="hyphen"]:not(ul, ol)::before {content: "-"; text-align: center;}
+[data-bullet="dot"]:not(ul, ol)::before {content: "\00B7"; text-align: center;}
+[data-bullet="star"]:not(ul, ol)::before {content: "*"; text-align: center;}
+[data-bullet="ref"]:not(ul, ol)::before {content: "※"; text-align: center;}
+
+[data-bullet].abs:not(ul, ol) {display: block; position: relative; padding-left: calc(4px + 0.9em);}
+[data-bullet].abs:not(ul, ol)::before {position: absolute; top: 0; left: 0;}
+
+[data-bullet].circle {display: block; position: relative;}
+[data-bullet].circle {padding-left: calc(4px + 1.2em);}
+[data-bullet].circle::before {position: absolute; top: 0.15em; left: 0; width: 1.2em; height: 1.2em; border-radius: 50%; background-color: var(--color-gray-50); line-height: 1.2; color: #fff;}
+[data-bullet].circle[data-level="1"]::before {background-color: var(--bullet-accent);}
+[data-bullet].circle[data-level="3"]::before {background-color: var(--color-lv3-50);}
+
+
+/* #endregion Bullet */
+
+/*===========================================================
+	@분류그룹 : DOC > Bullet > Bullet List
+===========================================================*/
+/* #region Bullet List */
+:is(ul, ol)[data-bullet] {display: block; overflow: hidden;}
+:is(ul, ol)[data-bullet] > li {display: flex;}
+:is(ul, ol)[data-bullet] > li::before {content: ""; display: block; position:relative; min-width: 0.9em; margin-right: var(--bullet-gap); white-space: nowrap; flex-shrink: 0;}
+:is(ul, ol)[data-bullet]:not([data-list]) > li {margin-top: 4px;}
+:is(ul, ol)[data-bullet]:not([data-list]) > li:first-child {margin-top: 0;}
+
+:is(ul, ol)[data-bullet].abs > li {display: block; position: relative; padding-left: calc(4px + 0.9em);}
+:is(ul, ol)[data-bullet].abs > li::before {position: absolute; top: 0; left: 0;}
+
+/*-----------------------@variation------------------------*/
+:is(ul, ol)[data-bullet="hyphen"] > li::before {content: "-"; text-align: center;}
+:is(ul, ol)[data-bullet="dot"] > li::before {content: "\00B7"; text-align: center;}
+:is(ul, ol)[data-bullet="star"] > li::before {content: "*"; text-align: center;}
+:is(ul, ol)[data-bullet="ref"] > li::before {content: "※"; text-align: center;}
+
+:is(ul, ol)[data-bullet="num"] {counter-reset: num;}
+:is(ul, ol)[data-bullet="num"] > li::before {counter-increment: num; content: counter(num, decimal-leading-zero);}
+:is(ul, ol)[data-bullet="num1"] {counter-reset: num1;}
+:is(ul, ol)[data-bullet="num1"] > li::before {counter-increment: num1; content: counter(num1, decimal) ".";}
+:is(ul, ol)[data-bullet="num2"] {counter-reset: num2;}
+:is(ul, ol)[data-bullet="num2"] > li::before {counter-increment: num2; content: counter(num2, decimal) ")";}
+:is(ul, ol)[data-bullet="num3"] {counter-reset: num3;}
+:is(ul, ol)[data-bullet="num3"] > li::before {counter-increment: num3; content: counter(num3, decimal); min-width: 1.5em; height: 1.5em; border-radius: 999px; background-color: var(--color-gray-70); text-align: center; color: #fff;}
+
+:is(ul, ol)[data-bullet="eng1"] {counter-reset: eng1;}
+:is(ul, ol)[data-bullet="eng1"] > li::before {counter-increment: eng1; content: counter(eng1, upper-alpha) "."; min-width: 1.2em;}
+:is(ul, ol)[data-bullet="eng2"] {counter-reset: eng2;}
+:is(ul, ol)[data-bullet="eng2"] > li::before {counter-increment: eng2; content: counter(eng2, upper-alpha) ")"; min-width: 1.2em;}
+:is(ul, ol)[data-bullet="eng3"] {counter-reset: eng3;}
+:is(ul, ol)[data-bullet="eng3"] > li::before {counter-increment: eng3; content: counter(eng3, upper-alpha); min-width: 1.5em; height: 1.5em; border-radius: 999px; background-color: var(--color-gray-70); text-align: center; color: #fff;}
+
+:is(ul, ol)[data-bullet].circle > li {display: block; position: relative;}
+:is(ul, ol)[data-bullet].circle > li {padding-left: calc(4px + 1.2em);}
+:is(ul, ol)[data-bullet].circle > li::before {position: absolute; top: 0.15em; left: 0; width: 1.2em; height: 1.2em; border-radius: 50%; background-color: var(--color-gray-50); line-height: 1.2; color: #fff; text-align: center;}
+:is(ul, ol)[data-bullet].circle[data-level="1"] > li::before {background-color: var(--bullet-accent);}
+:is(ul, ol)[data-bullet].circle[data-level="3"] > li::before {background-color: var(--color-lv3-50);}
+/* #endregion Bullet List */
+
+/*===========================================================
+	@분류그룹 : DOCS > List
+===========================================================*/
+/* #region List */
+[data-list*="down"] {
+    --list-gap: 12px;
+    --list-nested-gap: 2px;
+}
+[data-list*="down"] > li {margin-top: var(--list-gap);}
+[data-list*="down"] > li:first-child {margin-top: 0;}
+[data-list*="down"] :is(ul, ol) > li {margin-top: 8px;}
+[data-list*="down"] :is(ul, ol) :is(ul, ol) > li {margin-top: 4px;}
+[data-list*="down"] :is(ul, ol) :is(ul, ol) :is(ul, ol) > li {margin-top: var(--list-nested-gap);}
+
+/*-----------------------@variation------------------------*/
+[data-list*="indent"] :is(ul, ol) {margin-left: 12px;}
+
+[data-list*="1"] > li {margin-top: 14px;}
+[data-list*="1"] > li:first-child {margin-top: 0;}
+
+[data-list*="2"] > li {margin-top: 8px;}
+[data-list*="2"] > li:first-child {margin-top: 0;}
+:is(ul, ol) [data-list*="2"] > li:first-child {margin-top: 8px;}
+
+[data-list*="3"] > li {margin-top: 4px;}
+[data-list*="3"] > li:first-child {margin-top: 0;}
+:is(ul, ol) [data-list*="3"] > li:first-child {margin-top: 4px;}
+
+[data-list*="4"] > li {margin-top: 2px;}
+[data-list*="4"] > li:first-child {margin-top: 0;}
+:is(ul, ol) [data-list*="4"] > li:first-child {margin-top: 2px;}
+
+
+/* #endregion List */
+
+/*===========================================================
+	@분류그룹 : DOCS > 파일 아이콘
+===========================================================*/
+/* #region 파일 아이콘 */
+.icon-file {
+    --file-icon-size: 20px;
+}
+.icon-file {display: inline-flex; overflow: hidden; line-height: var(--file-icon-size); font-weight: 400; font-size: 16px; align-items: center; vertical-align: middle;}
+.icon-file::before {content: ''; display: inline-flex; width: var(--file-icon-size); height: var(--file-icon-size); background: url(@@root/images/site/kor/common/file.svg#i-etc) no-repeat center / 24px; line-height: inherit; vertical-align: middle; flex-shrink: 0;}
+.icon-file > *:first-child:not(.blind) {margin-left: 6px;}
+
+/*-----------------------@variation------------------------*/
+.icon-file[data-type="hwp"]::before {background-image: url(@@root/images/site/kor/common/file.svg#i-hwp);}
+.icon-file[data-type="img"]::before {background-image: url(@@root/images/site/kor/common/file.svg#i-img);}
+.icon-file[data-type="pdf"]::before {background-image: url(@@root/images/site/kor/common/file.svg#i-pdf);}
+.icon-file[data-type="ppt"]::before {background-image: url(@@root/images/site/kor/common/file.svg#i-ppt);}
+.icon-file[data-type="zip"]::before {background-image: url(@@root/images/site/kor/common/file.svg#i-zip);}
+.icon-file[data-type="txt"]::before {background-image: url(@@root/images/site/kor/common/file.svg#i-txt);}
+.icon-file[data-type="video"]::before {background-image: url(@@root/images/site/kor/common/file.svg#i-avi);}
+.icon-file[data-type="xls"]::before {background-image: url(@@root/images/site/kor/common/file.svg#i-xls);}
+.icon-file[data-type="etc"]::before {background-image: url(@@root/images/site/kor/common/file.svg#i-etc);}
+/* #endregion 파일 아이콘 */

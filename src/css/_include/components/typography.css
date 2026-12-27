@@ -1,0 +1,85 @@
+/*===========================================================
+	@분류그룹 : DOCS > Text (텍스트의 기본형)
+===========================================================*/
+/* #region Text (텍스트의 기본형) */
+/* Visual 폰트 (가장 큰 제목용) */
+[class*="tit-visual-"] {font-weight: 700; letter-spacing: 1px;}
+[class*="tit-visual-lg"] {font-size: 66px;}
+[class*="tit-visual-md"] {font-size: 50px;}
+[class*="tit-visual-sm"] {font-size: 40px;}
+
+/* Heading 폰트 (섹션 제목용) */
+[class*="tit-head-"] {font-weight: 700; letter-spacing: 1px;}
+[class*="tit-head-lg"] {font-size: 50px;}
+[class*="tit-head-md"] {font-size: 40px;}
+[class*="tit-head-sm"] {font-size: 32px;}
+
+/* Title 폰트 (일반 제목용) */
+:not([class*="tit-visual-"], [class*="tit-head-"])[class*="tit-"] {font-weight: 600;}
+[class*="tit-xxl"] {font-size: 32px; letter-spacing: 1px;}
+[class*="tit-xl"] {font-size: 25px;}
+[class*="tit-lg"] {font-size: 21px;}
+[class*="tit-md"] {font-size: 19px;}
+[class*="tit-sm"] {font-size: 17px;}
+[class*="tit-xs"] {font-size: 15px;}
+
+/* Text 폰트 (본문용) */
+[class*="txt-lg"] {font-size: 19px;}
+[class*="txt-md"] {font-size: 17px;}
+[class*="txt-sm"] {font-size: 15px;}
+[class*="txt-xs"] {font-size: 13px;}
+
+/*-----------------------@media----------------------------*/
+@media screen and (max-width: 1024px) {
+	/* Visual 폰트 (가장 큰 제목용) */
+	[class*="tit-visual-lg"] {font-size: 55px;}
+	[class*="tit-visual-md"] {font-size: 42px;}
+	[class*="tit-visual-sm"] {font-size: 34px;}
+
+	/* Heading 폰트 (섹션 제목용) */
+	[class*="tit-head-lg"] {font-size: 42px;}
+	[class*="tit-head-md"] {font-size: 34px;}
+	[class*="tit-head-sm"] {font-size: 28px;}
+
+	/* Title 폰트 (일반 제목용) */
+	[class*="tit-xxl"] {font-size: 28px;}
+	[class*="tit-xl"] {font-size: 22px;}
+	[class*="tit-lg"] {font-size: 19px;}
+	[class*="tit-md"] {font-size: 17px;}
+	[class*="tit-sm"] {font-size: 16px;}
+	[class*="tit-xsm"] {font-size: 14px;}
+
+	/* Text 폰트 (본문용) */
+	[class*="txt-lg"] {font-size: 17px;}
+	[class*="txt-md"] {font-size: 16px;}
+	[class*="txt-sm"] {font-size: 14px;}
+	[class*="txt-xs"] {font-size: 13px;}
+}
+@media screen and (max-width: 600px) {
+	/* Visual 폰트 (가장 큰 제목용) */
+	[class*="tit-visual-lg"] {font-size: 44px;}
+	[class*="tit-visual-md"] {font-size: 32px;}
+	[class*="tit-visual-sm"] {font-size: 28px;}
+
+	/* Heading 폰트 (섹션 제목용) */
+	[class*="tit-head-lg"] {font-size: 32px;}
+	[class*="tit-head-md"] {font-size: 26px;}
+	[class*="tit-head-sm"] {font-size: 22px;}
+
+	/* Title 폰트 (일반 제목용) */
+	[class*="tit-xxl"] {font-size: 24px;}
+	[class*="tit-xl"] {font-size: 20px;}
+	[class*="tit-lg"] {font-size: 18px;}
+	[class*="tit-md"] {font-size: 17px;}
+	[class*="tit-sm"] {font-size: 15px;}
+	[class*="tit-xsm"] {font-size: 14px;}
+
+	/* Text 폰트 (본문용) */
+	[class*="txt-lg"] {font-size: 16px;}
+	[class*="txt-md"] {font-size: 15px;}
+	[class*="txt-sm"] {font-size: 14px;}
+	[class*="txt-xs"] {font-size: 13px;}
+}
+
+
+/* #endregion Text (텍스트의 기본형) */

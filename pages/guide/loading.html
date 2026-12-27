@@ -1,0 +1,43 @@
+<!--
+  @title : 로딩
+  @name : Loading
+  @group : 오버레이
+  @icon : loader-circle
+  @order : 190
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>처리가 끝날 때까지 화면 전체에 대기 상태를 표시합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>로딩 표시</h2>
+  <p>1.5초 후 자동으로 닫힙니다.</p>
+  <div data-preview>
+    <button type="button" class="btn" id="loadData" data-level="1">데이터 불러오기</button>
+  </div>
+  <script data-preview-js>
+    document.querySelector('#loadData').onclick = () => {
+      cui.loading.show();
+      setTimeout(() => cui.loading.hide(), 1500);
+    };
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>#wrap</dt>
+      <dd>기존 #wrap에 로딩 요소를 자동으로 추가합니다.</dd>
+    </div>
+    <div>
+      <dt>hide()</dt>
+      <dd>실제 요청에서는 성공하거나 실패해도 로딩이 끝나도록 finally 안에서 호출하세요.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

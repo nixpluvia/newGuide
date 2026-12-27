@@ -1,0 +1,62 @@
+<!--
+  @title : 테이블
+  @name : Table
+  @group : 컴포넌트
+  @icon : table-2
+  @order : 80
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>열 제목과 행을 기준으로 비교할 수 있는 데이터를 표시합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>데이터 목록</h2>
+  <p>셀 크기에 따라 행 간격이 달라집니다.</p>
+  <div data-controls>
+    <label>셀 크기
+      <select data-target=".table" data-attr="data-size">
+        <option value="">기본</option>
+        <option value="sm">작게</option>
+        <option value="lg">크게</option>
+      </select>
+    </label>
+    <label>표 스타일
+      <select data-target=".table" data-attr="data-s">
+        <option value="">기본</option>
+        <option value="head-a">헤더 강조</option>
+        <option value="head-a hover-a">헤더 + 행 강조</option>
+      </select>
+    </label>
+  </div>
+  <div data-preview class="wide">
+    <table class="table">
+      <caption class="blind">신청 내역</caption>
+      <thead>
+        <tr><th scope="col">신청자</th><th scope="col">신청 항목</th><th scope="col">상태</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>김지우</td><td>정기 교육</td><td>승인</td></tr>
+        <tr><td>이하늘</td><td>특별 강좌</td><td>대기</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>scope="col"</dt>
+      <dd>열 제목을 같은 열의 데이터와 연결합니다.</dd>
+    </div>
+    <div>
+      <dt>scroll-table</dt>
+      <dd>표가 화면 너비보다 넓을 때 가로로 스크롤할 수 있는 컨테이너입니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

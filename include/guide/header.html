@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>@@title · Nix UI Guide</title>
+  <link rel="stylesheet" href="@@root/css/common.css">
+  <link rel="stylesheet" href="@@root/css/components.css">
+  <link rel="stylesheet" href="@@root/css/layout.css">
+  <link rel="stylesheet" href="@@root/css/guide.css">
+  <script src="@@root/js/core.js" defer></script>
+  <script src="@@root/js/components.js" defer></script>
+  <script src="@@root/js/libs/guide/prism.min.js" data-manual defer></script>
+  <script src="@@root/js/guide/icons.js" defer></script>
+  <script src="@@root/js/guide/preview.js" defer></script>
+  <script src="@@root/js/guide/guide.js" defer></script>
+</head>
+<body>
+<div id="wrap">
+  <a href="#content" class="g-skip">본문으로 이동</a>
+  @@include('include/guide/sidebar.html')
+  <div class="g-page">
+    <header class="g-bar">
+      <button class="g-tool" id="menu" aria-controls="sidebar" aria-expanded="false" aria-label="메뉴 열기"><i data-icon="menu"></i></button>
+      <div id="crumb"><i data-icon="layers"></i><span>@@group</span><i data-icon="chevron-right"></i><strong>@@title</strong></div>
+      <a href="@@root/guide/start.html" class="g-start"><i data-icon="book-open"></i>사용 가이드</a>
+      <button class="g-tool" id="theme" aria-label="다크 모드"></button>
+    </header>
+    <main id="content" tabindex="-1">

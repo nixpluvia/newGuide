@@ -1,0 +1,36 @@
+<!--
+  @title : 스위치
+  @name : Switch
+  @group : 입력과 선택
+  @icon : toggle-right
+  @order : 140
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>즉시 켜거나 끌 수 있는 설정을 표시합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>알림 설정</h2>
+  <p>레이블을 눌러 상태를 전환합니다.</p>
+  <div data-preview>
+    <div class="f-switch-inline">
+      <input type="checkbox" role="switch" id="notify" checked>
+      <label for="notify">새 소식 받기</label>
+    </div>
+  </div>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>checked</dt>
+      <dd>기본 활성화 상태입니다. 비활성 상태로 시작하려면 생략하세요.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

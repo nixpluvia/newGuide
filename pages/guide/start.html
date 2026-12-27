@@ -1,0 +1,56 @@
+<!--
+  @title : 사용 가이드
+  @name : Getting started
+  @group : 시작하기
+  @icon : book-open
+  @order : 10
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>기본 파일을 연결한 뒤 필요한 예시의 HTML과 JavaScript를 복사하세요.</p>
+</div>
+
+<section class="g-example">
+  <h2>공통 파일 연결</h2>
+  <p>기존 include/header.html을 가져온 페이지는 아래 파일을 중복으로 불러오지 마세요.</p>
+  <pre data-source>
+    &lt;link rel="stylesheet" href="./css/common.css"&gt;
+    &lt;link rel="stylesheet" href="./css/components.css"&gt;
+    &lt;link rel="stylesheet" href="./css/layout.css"&gt;
+    &lt;script src="./js/core.js"&gt;&lt;/script&gt;
+    &lt;script src="./js/components.js"&gt;&lt;/script&gt;
+  </pre>
+</section>
+
+<section class="g-example">
+  <h2>첫 번째 컴포넌트</h2>
+  <p>버튼을 눌러 알림이 표시되는지 확인하세요.</p>
+  <div data-preview>
+    <button type="button" class="btn" id="hello" data-level="1">알림 확인</button>
+  </div>
+  <script data-preview-js>
+    document.querySelector('#hello').onclick = () => alert('연결되었습니다.');
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>파일 경로</dt>
+      <dd>아래 코드는 빌드 결과의 최상위 HTML 기준입니다. Vite 원본에서는 ./ 대신 &#64;@root/를 사용하세요.</dd>
+    </div>
+    <div>
+      <dt>초기화 시점</dt>
+      <dd>전체 복사한 코드는 아래 공통 파일이 로드된 뒤 본문 안에 붙여 넣으세요. 같은 컴포넌트의 초기화 함수는 DOMContentLoaded 전에 한 번만 실행하세요.</dd>
+    </div>
+    <div>
+      <dt>복사 범위</dt>
+      <dd>예시의 HTML과 JS를 각각 복사하거나 전체 복사로 한 번에 가져올 수 있습니다. 가이드의 메뉴와 코드 표시 스크립트는 필요하지 않습니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

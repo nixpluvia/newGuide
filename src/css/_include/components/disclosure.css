@@ -1,0 +1,128 @@
+/*===========================================================
+	@분류그룹 : Components > Disclosure
+===========================================================*/
+/* #region Disclosure */
+/* #endregion Disclosure */
+
+/*===========================================================
+	@분류그룹 : Disclosure > Tabbox
+===========================================================*/
+/* #region Tabbox */
+[data-tab],
+[data-tab-trigger] {cursor: pointer;}
+
+[data-tab-trigger],
+[data-tab-con] {display: none;}
+[data-tab-con].active {display: block;}
+
+@media screen and (max-width: 768px) {
+	[data-tab-trigger] {display: flex;}
+}
+
+/* #endregion Tabbox */
+
+/*===========================================================
+	@분류그룹 : Disclosure > Tabbox
+===========================================================*/
+/* #region Tabbox */
+.tab-area {display: block; position: relative; margin-bottom: 40px;}
+.tab-head {
+    --tab-height: 46px;
+    --tab-padding: 4px 8px;
+    --tab-border: var(--color-gray-30);
+    --tab-active: var(--color-lv1-60);
+}
+.tab-head {display: flex; overflow-y: hidden; overflow-x: auto;}
+.tab-head > li {display:block;}
+.tab-head > li > .btn-tab {display: flex; position: relative; width: 100%; min-height: var(--tab-height); height: 100%; padding: var(--tab-padding); border-bottom: 1px solid var(--tab-border); background-color: var(--color-white); line-height: 1.2; font-weight: 700; font-size: 22px; color: var(--color-gray-60); text-align: center; cursor: pointer; align-items: flex-start; justify-content: center;}
+.tab-head > li > .btn-tab::after {content: ""; position: absolute; bottom: -1px; left: 50%; width: 0; height: 2px; background-color: var(--color-lv1-60);}
+
+.tab-body {display: block;}
+
+/*-----------------------@variation------------------------*/
+.tab-head[data-size="sm"] > li > .btn-tab {min-height: 40px; padding: 0 12px; font-size: 17px;}
+.tab-head[data-size="lg"] > li > .btn-tab {min-height: 56px; padding: 0 20px; font-size: 19px;}
+.tab-head[data-size="xl"] > li > .btn-tab {min-height: 64px; padding: 0 24px; font-size: 19px;}
+
+.tab-head[data-s*="full"] > li {flex: 1 0 0;}
+.tab-head[data-s*="full-4"] > li {flex: 1 0 calc(100% / 3);}
+.tab-head[data-s*="full-3"] > li {flex: 1 0 calc(100% / 4);}
+.tab-head[data-s*="full-2"] > li {flex: 1 0 calc(100% / 6);}
+
+/*-----------------------@interaction----------------------*/
+/* basic */
+.tab-head > li > .btn-tab {transition: background 0.3s, color 0.3s;}
+.tab-head > li > .btn-tab:hover {background-color: var(--color-lv1-5);}
+.tab-head > li > .btn-tab.active {color: var(--tab-active);}
+
+.tab-head > li > .btn-tab::after {transition: left 0.3s, width 0.3s;}
+.tab-head > li > .btn-tab.active::after {left: 0; width: 100%;}
+
+.tab-head > li > .btn-tab:focus-visible {outline: 2px dashed var(--tab-active); outline-offset: -2px;}
+
+/*-----------------------@media----------------------------*/
+@media screen and (max-width: 1024px) {
+    .tab-head > li > .btn-tab {font-size: 18px; align-items: center;}
+}
+@media screen and (max-width: 768px) {
+	.tab-head > li > .btn-tab {font-size: 17px;}
+
+	/* drop 형태 */
+	.tab-area > [data-tab-trigger] {overflow: hidden; position: relative; z-index: 2; width: 100%; min-height: 46px; padding: 4px 8px; background-color: var(--color-white); line-height: 1.2; font-weight: 700; font-size: 17px; color: var(--color-lv1-60); text-align: center; cursor: pointer; align-items: center; justify-content: center;}
+	.tab-area > [data-tab-trigger]::before {content: ""; position: absolute; bottom: 0; left: 0; width: 100%; height: 2px; background-color: var(--color-lv1-60);}
+	.tab-area > [data-tab-trigger]::after {content: ""; position: absolute; top: calc(50% - 10px); right: 10px; width: 20px; height: 20px; background: url(@@root/images/site/kor/common/layout.svg#i-arr-down) no-repeat center / contain;}
+	.tab-area > [data-tab-trigger].active {background-color: var(--color-lv1-5);}
+	.tab-area > [data-tab-trigger].active::after {background-image: url(@@root/images/site/kor/common/layout.svg#i-arr-down-primary); transform: rotate(180deg);}
+	.tab-area .tab-head[data-tab-type="drop"] {display: block; overflow: hidden; position: absolute; z-index: 10; width: 100%; height: 0; background-color: #fff;}
+	.tab-area .tab-head[data-tab-type="drop"] > li > .btn-tab {padding: 8px 16px; border: 1px solid var(--color-gray-30); border-top: 0; font-size: 16px; align-items: center}
+	.tab-area .tab-head[data-tab-type="drop"] > li > .btn-tab::after {display: none;}
+	.tab-area .tab-head[data-tab-type="drop"].drop {overflow-y: auto; height: auto; max-height: 60vh; box-shadow: 3px 4px 7.8px 0px rgba(15, 73, 181, 0.14);}
+}
+/* #endregion Tabbox */
+
+/*===========================================================
+	@분류그룹 : Disclosure > Accordion
+===========================================================*/
+/* #region Accordion */
+/* 기본 필수 스타일 */
+[data-acr-list] [data-acr-item] [data-acr-btn] {cursor: pointer;}
+[data-acr-list] [data-acr-item] [data-acr-con] {display: none;}
+[data-acr-list] [data-acr-list] {display: none;}
+/* #endregion Accordion */
+
+/*===========================================================
+	@분류그룹 : Accordion > 아코디언 스타일1
+===========================================================*/
+/* #region 아코디언 스타일1 */
+.accordion {
+    --accordion-height: 48px;
+    --accordion-inset: 16px;
+    --accordion-line: var(--color-gray-30);
+    --accordion-active: var(--color-lv1-60);
+}
+.accordion {border-bottom: 1px solid var(--accordion-line);}
+.accordion .list {display: block;}
+.accordion .list > li {display: block; position: relative;}
+.accordion .list > li > .btn-acr {display: flex; position: relative; width: 100%; height: var(--accordion-height); padding: 0 var(--accordion-height) 0 var(--accordion-inset); border-top: 1px solid var(--accordion-line); background-color: #fff; font-weight: 400; font-size: 16px; color: #000000; align-items: center;}
+.accordion .list > li > .list {margin-left: var(--accordion-inset);}
+.accordion .list > li > .acr-con {padding: 24px var(--accordion-inset);}
+
+/* fold */
+.accordion .list > li > .btn-acr.fold::before {content:""; position: absolute; top: calc(50% - 8px); right: 16px; width: 16px; height: 16px; background: url(@@root/images/site/kor/common/i_arr_down.svg) no-repeat center / 16px;}
+/*-----------------------@variation------------------------*/
+.accordion[data-size="lg"] .list > li > .btn-acr {height: 56px; padding-right: 52px; font-size: 17px;}
+.accordion[data-size="lg"] .list > li > .btn-acr.fold::before {background-size: 20px;}
+.accordion[data-size="xl"] .list > li > .btn-acr {height: 64px; padding-right: 56px; font-size: 19px;}
+.accordion[data-size="xl"] .list > li > .btn-acr.fold::before {background-size: 24px;}
+
+/*-----------------------@interaction----------------------*/
+.accordion .list > li > .btn-acr {transition: color 0.3s;}
+.accordion .list > li > .btn-acr:focus-visible {outline: 2px solid var(--accordion-active); outline-offset: -0.4em;}
+
+.accordion .list > li > .btn-acr:focus-visible,
+.accordion .list > li > .btn-acr:hover,
+.accordion .list > li > .btn-acr.active {color: var(--accordion-active);}
+.accordion .list > li > .btn-acr.active {font-weight: 600;}
+
+.accordion .list > li > .btn-acr.active.fold::before {transform: rotate(180deg);}
+/* #endregion 아코디언 스타일1 */

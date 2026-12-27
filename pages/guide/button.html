@@ -1,0 +1,79 @@
+<!--
+  @title : 버튼
+  @name : Button
+  @group : 컴포넌트
+  @icon : mouse-pointer-click
+  @order : 60
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>사용자의 동작을 유도하는 요소입니다. 행동의 중요도와 용도에 따라 스타일을 선택하세요.</p>
+</div>
+
+<section class="g-example">
+  <h2>기본 버튼</h2>
+  <p>크기와 스타일을 바꾸면 아래 HTML에 즉시 반영됩니다.</p>
+  <div data-controls>
+    <label>크기
+      <select data-target=".btn" data-attr="data-size">
+        <option value="">기본</option>
+        <option value="xs">아주 작게</option>
+        <option value="sm">작게</option>
+        <option value="lg">크게</option>
+        <option value="xl">아주 크게</option>
+      </select>
+    </label>
+    <label>스타일
+      <select data-target=".btn" data-attr="data-s">
+        <option value="">채움</option>
+        <option value="outline">테두리</option>
+        <option value="fill">전체 너비</option>
+        <option value="outline fill">전체 너비 + 테두리</option>
+      </select>
+    </label>
+  </div>
+  <div data-preview>
+    <button type="button" class="btn">기본 버튼</button>
+    <button type="button" class="btn" data-level="1">주요 버튼</button>
+    <button type="button" class="btn" data-level="2">보조 버튼</button>
+    <button type="button" class="btn" data-level="3">강조 버튼</button>
+    <button type="button" class="btn" data-level="4">일반 버튼</button>
+  </div>
+</section>
+
+<section class="g-example">
+  <h2>버튼 그룹</h2>
+  <p>폼 하단의 동작을 한 줄에 모으고 주요 동작을 마지막에 배치합니다.</p>
+  <div data-preview>
+    <div class="btn-g-wrap center">
+      <button type="button" class="btn">취소</button>
+      <button type="submit" class="btn" data-level="1">저장하기</button>
+    </div>
+  </div>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>.btn</dt>
+      <dd>모든 버튼에 사용하는 기본 클래스입니다. 폼 안에서 제출을 원하지 않으면 type="button"을 지정하세요.</dd>
+    </div>
+    <div>
+      <dt>data-level</dt>
+      <dd>1은 주요 동작, 2와 3은 보조·강조 동작, 4는 중립적인 동작에 사용합니다.</dd>
+    </div>
+    <div>
+      <dt>data-size</dt>
+      <dd>xs, sm, lg, xl을 지원합니다. 기본 크기는 속성을 생략하세요.</dd>
+    </div>
+    <div>
+      <dt>data-s</dt>
+      <dd>outline은 테두리, fill은 전체 너비입니다. data-s="outline fill"처럼 조합할 수 있습니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

@@ -1,0 +1,46 @@
+<!--
+  @title : 드롭박스
+  @name : Dropbox
+  @group : 오버레이
+  @icon : chevrons-up-down
+  @order : 200
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>버튼 아래에 추가 동작을 펼칩니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>바로가기 메뉴</h2>
+  <p>메뉴를 열어 다른 가이드로 이동할 수 있습니다.</p>
+  <div data-preview>
+    <div data-dropbox-wrap="quick">
+      <button class="btn" type="button" data-dropbox-trigger="quick" aria-expanded="false">바로가기 ▾</button>
+      <div data-dropbox-target="quick" aria-hidden="true">
+        <a class="btn" href="./button.html">버튼</a>
+        <a class="btn" href="./tabs.html">탭</a>
+      </div>
+    </div>
+  </div>
+  <script data-preview-js>
+    cui.dropbox();
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>data-dropbox-wrap</dt>
+      <dd>같은 그룹의 버튼과 대상을 감쌉니다.</dd>
+    </div>
+    <div>
+      <dt>닫기</dt>
+      <dd>열기 버튼을 다시 누르거나 바깥 영역을 클릭하세요.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

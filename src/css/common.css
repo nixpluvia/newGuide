@@ -1,0 +1,105 @@
+@charset "UTF-8";
+
+@import "./_include/common/normalize.css";
+
+/*===========================================================
+	@분류그룹 : 공통변수 > 색상
+===========================================================*/
+/* #region 색상 */
+:root {
+    /* 색상 */
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    /* 색상 > lv1 (primary) */
+    --color-lv1-5: #EAF2FF;
+    --color-lv1-10: #cdd9e9;
+    --color-lv1-20: #b3c6de;
+    --color-lv1-30: #99b3d3;
+    --color-lv1-40: #668dbd;
+    --color-lv1-50: #005BAC;
+    --color-lv1-60: #002F7B;
+    --color-lv1-70: #00255f;
+    --color-lv1-80: #001c44;
+    --color-lv1-90: #001228;
+
+    /* 색상 > lv2 (secondary) */
+    --color-lv2-5: #E6F7EC;
+    --color-lv2-10: #C2EFD3;
+    --color-lv2-20: #99E6B8;
+    --color-lv2-30: #66D98F;
+    --color-lv2-40: #33C966;
+    --color-lv2-50: #07A33E;
+    --color-lv2-60: #068C35;
+    --color-lv2-70: #04762C;
+    --color-lv2-80: #045A22;
+    --color-lv2-90: #034219;
+    
+    /* 색상 > lv3 (point) */
+    --color-lv3-5: #FFF4E8;
+    --color-lv3-10: #FFD9B3;
+    --color-lv3-20: #FFC285;
+    --color-lv3-30: #FFAA57;
+    --color-lv3-40: #FF931A;
+    --color-lv3-50: #EB6100;
+    --color-lv3-60: #C44F00;
+    --color-lv3-70: #9D3E00;
+    --color-lv3-80: #662900;
+    --color-lv3-90: #331400;
+
+    /* 색상 > gray */
+    --color-gray-5: #F8F8F8;
+    --color-gray-10: #F0F0F0;
+    --color-gray-20: #E4E4E4;
+    --color-gray-30: #D8D8D8;
+    --color-gray-40: #C6C6C6;
+    --color-gray-50: #8E8E8E;
+    --color-gray-60: #717171;
+    --color-gray-70: #555555;
+    --color-gray-80: #2D2D2D;
+    --color-gray-90: #1D1D1D;
+}
+/* #endregion 색상 */
+
+/*===========================================================
+	@분류그룹 : Accessibility > blind
+===========================================================*/
+/* #region blind */
+.blind,
+.hidden {overflow: hidden !important; position: absolute !important; width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important; border: 0 !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important;}
+
+/* #endregion blind */
+
+/*===========================================================
+	@분류그룹 : essential > 공통
+===========================================================*/
+/* #region 공통 */
+/* 스크롤 전파 방지 */
+.prevent-scroll {overscroll-behavior: contain; -ms-scroll-chaining: none;}
+
+/* 스크롤바 커스텀 */
+@media (hover: hover) and (pointer: fine) {
+	.scrollbar-custom::-webkit-scrollbar {width: 8px; height: 8px; box-sizing: content-box;}
+	.scrollbar-custom::-webkit-scrollbar-thumb {border-radius: 8px; background: var(--color-gray-50);}
+	.scrollbar-custom::-webkit-scrollbar-track {padding: 0 8px; border-radius: 10px; background: var(--color-gray-20);}
+}
+
+
+/* #endregion 공통 */
+
+/*===========================================================
+	@분류그룹 : Display
+===========================================================*/
+/* #region Display */
+.block {display: block;}
+.inline-block {display: inline-block;}
+.inline {display: inline;}
+.flex {display: flex;}
+.inline-flex {display: inline-flex;}
+
+
+/* #endregion Display */
+
+@import "./_include/common/sizing.css";
+@import "./_include/common/layout.css";
+@import "./_include/common/utilities.css";

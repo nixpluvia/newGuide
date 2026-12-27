@@ -1,0 +1,41 @@
+<!--
+  @title : 더보기
+  @name : Expand
+  @group : 유틸리티
+  @icon : rows-3
+  @order : 220
+-->
+@@include('include/guide/header.html')
+
+<div class="g-intro">
+  <h1>@@title <span>@@name</span></h1>
+  <p>버튼으로 상세 정보 영역의 활성 상태를 전환합니다.</p>
+</div>
+
+<section class="g-example">
+  <h2>상세 정보</h2>
+  <p>한 번 더 누르면 내용이 접힙니다.</p>
+  <div data-preview>
+    <button type="button" class="btn" data-expand-trigger="more" aria-expanded="false">상세 정보</button>
+    <p data-expand-target="more" aria-hidden="true" hidden>문의 시간은 평일 09:00~18:00입니다.</p>
+  </div>
+  <script data-preview-js>
+    cui.expand.init();
+    const panel = document.querySelector('[data-expand-target="more"]');
+    document.querySelector('[data-expand-trigger="more"]').addEventListener('click', () => {
+      panel.hidden = panel.getAttribute('aria-hidden') === 'true';
+    });
+  </script>
+</section>
+
+<section class="g-notes">
+  <h2>사용 방법</h2>
+  <dl>
+    <div>
+      <dt>aria-hidden</dt>
+      <dd>기존 모듈은 속성과 클래스만 바꾸므로 예시에서는 hidden 속성도 함께 동기화합니다.</dd>
+    </div>
+  </dl>
+</section>
+
+@@include('include/guide/footer.html')

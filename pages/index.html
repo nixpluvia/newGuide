@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>Nix UI Guide</title>
+  <script>
+    // 기존 ?view= 주소도 개별 가이드 파일로 연결합니다.
+    const view = new URLSearchParams(location.search).get('view')
+    const pages = '@@guideIds'
+    const page = pages.includes(encodeURIComponent(view)) ? encodeURIComponent(view) : 'button'
+    location.replace('./guide/' + page + '.html' + location.hash)
+  </script>
+</head>
+<body><a href="./guide/button.html">컴포넌트 가이드 열기</a></body>
+</html>
